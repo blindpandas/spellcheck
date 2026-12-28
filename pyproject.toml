@@ -1,0 +1,6 @@
+[tool.ruff]
+line-length = 110
+builtins = ["_", "ngettext"]
+extend-exclude = [".work","site_scons"]
+[tool.ruff.format]
+indent-style = "tab"

@@ -1,68 +1,33 @@
-# Yazım Denetimi  
+# Yazım denetimi 2.0
 
-- yazarlar: Fawaz Abdulrahman<fawaz.ar94@gmail.com> ve  
-- Musharraf Omer<ibnomer2011@hotmail.com>  
-- sürüm: 1.1
-- İndir: [Kararlı Sürüm:][1]  
+Fawaz Abdul Rahman ve Musharraf Omer tarafından geliştirilmiştir. 64 bit Windows üzerinde NVDA 2026.1 veya daha yeni bir sürüm gerekir.
 
-## Hakkında:  
+Metni seçip NVDA+Alt+S tuşlarına basın. Hatalar arasında sol ve sağ okla ilerleyin. Enter veya aşağı okla önerileri açın. Yukarı ve aşağı okla gezinip Enter ile seçin. Ctrl+Shift+P sözcüğü veya öneriyi harf harf okur. Geri sil seçimi temizler. Escape ile geri dönün veya incelemeyi iptal edin.
 
-Eklentinin amacı metindeki yazım hatalarını hızlı bir şekilde bulup düzeltebilmemize imkan sağlamaktır.  
-Ayrıca, Sözlükte bulunmayan kelimeleri ekleyebileceğiniz kişisel bir kelime listesi de oluşturabilirsiniz.  
+Bir sözcüğün tüm örneklerini bu inceleme için yok sayabilir veya kişisel sözlüğe ekleyebilirsiniz. Ctrl+R değişiklikleri uygular ve sözcükleri kaydeder. Desteklenmeyen düzenleyicilerde Ctrl+C ile düzeltilen metni kopyalayıp elle yapıştırın. Kopyalama pano içeriğini değiştirir ve kişisel sözcükleri kaydetmez. Değiştirme biçimlendirmeyi etkileyebilir.
 
-## Kullanım:  
+Desteklenen tarayıcı alanlarında Ctrl+R, pano içeriğini değiştirmeden ve düzeltilen metni düz metin olarak yapıştırmadan önce onay ister. Göndermeden önce sonucu kontrol edin.
 
-- Denetlemek istediğiniz metnin tümünü CTRL+A ile seçmeli veya dilediğiniz bir kısmını diğer seçme yöntemleri ile seçmelisiniz.  
-- Eklenti arayüzünü çağırmak için NVDA+Alt+s tuşlarına basın.  
-- Yazım denetimi varsayılan yazma dilinize göre yapılacaktır.  
-- Alternatif olarak, NVDA+ALT+SHIFT+L tuşlarına basarak açılacak listeden dilediğiniz dili seçebilirsiniz.  
-- hata yoksa yazım hatası olmadığını belirten bir mesaj duyurusu yapılır.  
-- hata olması durumunda, yanlış yazılan kelimeler arasında gezinmek için sağ ve sol yön tuşlarını, Öneri listesini açmak için Enter veya aşağı yön tuşunu kullanın.  
-- Öneri listesinde Aşağı ve yukarı yön tuşları ile gezebilir, dilediğiniz öneriyi seçtikten sonra Enter tuşu ile ilgili öneriyi uygulayabilirsiniz. Sağ ve Sol yön tuşları ile hatalı kelimeler arasında gezinirken, NVDA öneri listesinden seçtiğimiz kelimeyi de seslendirecektir.  
-- Sağ ve sol yön tuşları ile hatalar arasında gezinirken, seçilen bir öneriyi kaldırmak için Geri Silme(Back Space) tuşuna basabilirsiniz.  
-- Bittiğinde, vurgulanan metinde seçilen önerileri değiştirmek için Control + r tuşlarına basın.  
-- Control+r, sözcükleri değiştirmeye ek olarak, bu seçeneği işaretlediyseniz sözcüğü kişisel sözlüğe de ekler.  
+Onayı atlamak için “Bu profilde bir daha sorma” seçeneğini işaretleyip “Yapıştır”ı seçin. Yapıştırmadan incelemeye dönmek için Escape tuşuna basın. Onayı NVDA'nın Yazım denetimi ayarlarından yeniden etkinleştirebilirsiniz.
 
-### kişisel sözlük:
+Varsayılan dil klavyeyi izler. NVDA ayarlarında her profil için dili ve sesleri belirleyin. NVDA+Alt+Shift+L ile geçici bir dil seçin. Profil ayarına dönmek için yeniden basın. Arapça ve İngilizce çevrimdışı kullanılabilir. Diğer sözlükleri izninizle GitHub üzerinden LibreOffice'ten indirir. İndirmeden sonra denetimi tekrarlayın. Metin gönderilmez. Kişisel sözlükler NVDA yapılandırmasındaki spellcheck_dictionaries klasöründedir. Yazım denetimi seçilen dili ve klavye ya da profil diline dönüldüğünü duyurur.
 
-öneriler menüsünde, kelimeyi kişisel sözlüğe ekleme seçeneği vardır. Benzer bir yazım yanlışı kelimesini bir daha aradığınızda, kişisel sözlük kelimeleri, normal sözlüğe ek olarak öneriler listesinde görünecektir.  
-Örneğin, kişisel sözlüğe "Fawaz" kelimesini eklerseniz, bir dahaki sefere "Fawz" yazdığınızda "Fawaz" gösterilen öneriler arasında bulunur.  
-Kişisel sözlüğe eklenen herhangi bir kelimeyi, NVDA'nın kullanıcı yapılandırma klasöründeki yazım denetimi_dic klasöründe bulunan (dil etiketi) dosyasını (dil etiketi) düzenleyerek kaldırabilirsiniz.  
-Bu, kurulu sürüm appdata/roaming/nvda ve taşınabilir sürüm kullanıcı yapılandırma klasörü içindir.  
-ABD İngilizcesi için dosya adı en_US.dic olacaktır.  
+## Dil arama
 
-### Bu defa yok say:  
+Arama alanına dil adını veya kodunu yazın. Örneğin eng İngilizce çeşitlerini, en-US Amerikan İngilizcesini bulur. Kısa bir duraklamadan sonra sonuç sayısı ve ilk sonuç okunur. Aşağı okla listeye geçin, Enter ile seçin. Ctrl+F ile aramaya dönün. Escape ile iptal edin.
 
-Hata listesinde bulunan bir kelimeyi, öneri listesinin en sondan ikinci seçeneği olan "Bu defa yok say" seçeneğini kullanarak bu defalık bu şekilde kalmasını sağlayabilirsiniz.
-örneğin: "merhaba nvda kullanıcıları, nvda ve eklentileriyle harika vakit geçireceğinizi umuyoruz. Şüphesiz, nvda harika bir ekran okuyucudur.", Metninde üç hata bulunur. Eğer NVDA kelimesi için "Bu defa yok Say" seçeneğini kullanırsak, Hata sayısı sıfıra düşecek ve hiç hata bulunmayacaktır.  
+İndirilen sözlükler en üsttedir. Bir indirmeyi kaldırmak için yazım denetimi ayarlarında denetim dilini açın. İndirilen sözlüğü seçin, Tab ile kaldır düğmesine gidin ve onaylayın. Kaldırma tüm profiller için hemen uygulanır ve kişisel sözcükler korunur.
 
-## Diğer diller için destek:
+## Hataları inceleme ve kişisel sözcükler
 
-Eklenti, varsayılan olarak, eklentiyi yüklerken izninizle yüklenecek olan İngilizce sözlükle birlikte gelir.  
-Yazım denetimi, varsayılan klavye giriş diline bağlı olarak yapılacaktır.  
-Ancak, sözlük önceden yüklenmemişse, NVDA sizden o dilin sözlüğünü yüklemenizi isteyecektir.  
-Evet'e tıkladığınızda, sözlük yüklenecek ve varsayılan klavye dilinde denetim yapılacaktır.  
-Ek olarak, bir dili manuel olarak seçebileceğiniz ve daha önce indirilmemişse sözlüğü indirebileceğiniz veya o dilde yazım denetimi yapabileceğiniz dillerin listesini getirmek için NVDA+ALT+SHIFT+L tuşlarına basabilirsiniz.  
-Varsayılan klavye diline dönmek için aynı kısa yol tuşlarına tekrar basabilirsiniz.  
+Pencere başlığı seçili metindeki hata sayısını bildirir. Odak ilk hatadadır. Hata veya öneri listesinde Ctrl+Shift+S ile seçim içindeki özgün cümleyi dinleyin. Hatanın her iki tarafında en fazla 300 karakter okunur. NVDA+Alt+Shift+S geçerli dili ve kaynağını değiştirmeden bildirir. Geçici dil seçici son seçiminizi hatırlar.
 
-## notlar
+Yazım denetimi ayarlarında Kişisel sözlüğü yönet düğmesine basıp dili seçin. Aramak için sözcüğün bir kısmını yazın. Eklemek için tamamını yazıp Sözcük ekle düğmesine basın. Aşağı ile listeye, Ctrl+F ile aramaya geçin. Silmek için Delete tuşuna basıp onaylayın. Değişiklikler tüm profiller için hemen kaydedilir ve sonraki denetimde uygulanır.
 
-- Escape tuşuna basarsanız, yapılan deyişiklikler kaydedilmeden pencereden çıkılacaktır.  
-- Herhangi bir metni değiştirmeden sadece kişisel sözlüğe kelime eklemek isteseniz bile, bu kelimelerin kişisel sözlüğe eklenmesi için control+r tuşlarına basmanız gerekir.  
-- Yazım denetleme kısa yolu olan (NVDA+alt+s), Kaydetme kısayol tuşu (kontrol+r) ve manuel dil seçim kısayol tuşu olan (NVDA+Alt+SHIFT+L) seçeneklerini Girdi hreketleri iletişim kutusundan değiştirebilirsiniz.  
+## Klavye dili eşlemeleri
 
+Klavye izlenirken düzenleyicide istediğiniz klavyeye geçip NVDA+Alt+Shift+K tuşlarına basın. Aşağı ile öneriyi dinleyin veya bir dil arayın ve Enter ile onaylayın. Eşlemeyi kaldırmak için listenin başındaki Otomatik algılama seçeneğini seçin. NVDA+Alt+Shift+S etkin dili bildirir.
 
-## klavye kısayolları:
+Ana yazım denetimi ayarlarında tanınan klavye düzenlerini giriş diline tercih edebilirsiniz. Her klavyeye ayrı bir dil atamak için Klavye dili eşlemelerini açın. Bu seçenek başlangıçta kapalıdır. Öncelik sırasıyla geçici dil, sabit profil dili, klavye eşlemesi ve otomatik algılamadadır. Eşlemeler etkin NVDA profilinde saklanır. Windows ayarları değişmez.
 
-- NVDA+alt+s: Eklentiyi etkinleştirir. (Giriş hareketlerinden değiştirilebilir).  
--Sağ ve Sol yön tuşları: Bulunan Yazım hataları arasında dolaşmamızı sağlar.  
-- Enter veya Aşağı yön tuşu: Öneri listesini açar.  
-- Yukarı ve aşağı yön tuşu: öneriler arasında gezinmemizi sağlar.  
-- enter: üzerinde bulunan öneriyi seçer.  
-- backspace: Seçilen bir öneriyi kaldırır.
-- Ctrl + c: düzeltilmiş metni seçili metni değiştirmeden panoya kopyalamak için. (Giriş hareketlerinden değiştirilebilir).  
-- control + r: metin alanında seçilen önerileri değiştirmek için  kullanılır. (Giriş hareketlerinden değiştirilebilir).  
-- Escape: Hem öneriler menüsünü hem de yanlış yazılmış sözcükler menüsünü kapatır.  
-- NVDA+Alt+SHIFT+L: Farklı diller seçebileceğimiz bir liste açar. (giriş hareketlerinden değiştirilebilir).  
-
-[1]: https://github.com/blindpandas/spellcheck/releases/download/v1.1/spellcheck-1.1.nvda-addon
+<!-- Updated for Spellcheck 2.0 on 2026-12-27. -->

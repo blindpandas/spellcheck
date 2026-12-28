@@ -1,0 +1,1072 @@
+{
+  "revision": "79195b017e6d70151337856c59e7d13d311d6630",
+  "pairs": {
+    "af_ZA": {
+      "path": "af_ZA/af_ZA",
+      "aff": [
+        4969,
+        "fdfcdd04d700fc4ac94be63930167fa942ee5ffb471b52a6f4e0c68362dd63d2"
+      ],
+      "dic": [
+        1214886,
+        "8d806f90146059ea18b49c2352d188bd27dcc571a06815794facaa176aa5a5de"
+      ]
+    },
+    "an_ES": {
+      "path": "an_ES/an_ES",
+      "aff": [
+        541818,
+        "a4a0858a99b7eb028038be531c3ffc999c9c85596899b673113053b7b2135d6e"
+      ],
+      "dic": [
+        727798,
+        "2eddd5cc7acd45a8e651864b29cc5a6442114eddf900d43292fbe7bbb9dd93c6"
+      ]
+    },
+    "ar": {
+      "path": "ar/ar",
+      "aff": [
+        86949,
+        "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3"
+      ],
+      "dic": [
+        7217161,
+        "2a3e5367f61c1583734db9d66734f5603e6be5c2d227cf5c5cd7e4ca586e34fe"
+      ]
+    },
+    "as_IN": {
+      "path": "as_IN/as_IN",
+      "aff": [
+        271,
+        "f2670a0dc8f24b2da8f89f71914f820e7bed1dfd7dc3ec1a5e7a14d371eb1ee5"
+      ],
+      "dic": [
+        1912331,
+        "38d4ca36134a63b57766febc15f12e257eb5c0c33fbaac68e9c3312f8bf843fd"
+      ]
+    },
+    "be_BY": {
+      "path": "be_BY/be-official",
+      "aff": [
+        184150,
+        "0a7f8246a352e7eea61f88d44a200a277a8a5dd5b06f1d7725f16138d1b751c1"
+      ],
+      "dic": [
+        10607006,
+        "86237db80ddf5dc68d4319abed4de709a2096835042b332cf323207c13e869cd"
+      ]
+    },
+    "bg_BG": {
+      "path": "bg_BG/bg_BG",
+      "aff": [
+        58189,
+        "cb6bfc56d6b1e70c812061086d7ec5ad6aaf6d35acd927a035f1cee0188ea477"
+      ],
+      "dic": [
+        1566331,
+        "416f956a6e8f607565113eafc8bd35a4a5720df28c100b20e023845868b963cb"
+      ]
+    },
+    "bn_BD": {
+      "path": "bn_BD/bn_BD",
+      "aff": [
+        125422,
+        "6beeacefab0f691cb415c9ab8de227091a3be65510c3d8c0479513b261e61b97"
+      ],
+      "dic": [
+        2237684,
+        "cfc78b361861a726d22f0654d7c4e0b47f843c4a9e8b605c4c99e91ea683e116"
+      ]
+    },
+    "bo": {
+      "path": "bo/bo",
+      "aff": [
+        1706,
+        "b1b4501d05bd269c1edb01d62e9d04536697ee22afadd2b2bc0d068a7bfaa5b4"
+      ],
+      "dic": [
+        4637,
+        "92e2ed6d89627852befd08572a5d8241674614083ffa53b66418fd68b49c85b5"
+      ]
+    },
+    "br_FR": {
+      "path": "br_FR/br_FR",
+      "aff": [
+        13544,
+        "108c2d8ed86695497e60a0111013a69af4d18326722f61ec45ba041239919abe"
+      ],
+      "dic": [
+        3968237,
+        "2722fae5934b07e8994a108826b5ca9b9040cdfffc5a07c776b90f4d8b7560a4"
+      ]
+    },
+    "bs_BA": {
+      "path": "bs_BA/bs_BA",
+      "aff": [
+        17468,
+        "c25f10c556319c5725ae186e1cef767541214e272422b11fadc519e4c2487ff6"
+      ],
+      "dic": [
+        339863,
+        "eb6778f2f311dbc71997fe790a28d26ea9d1183ef5579e6ec05f7f7141246cd6"
+      ]
+    },
+    "ca_valencia": {
+      "path": "ca/dictionaries/ca-valencia",
+      "aff": [
+        52680,
+        "2e0b44b5dffd1b9b2f1af432f7db43f847f32e0103a91ba961e8652128dc9fad"
+      ],
+      "dic": [
+        3091032,
+        "8f65e295eac2ae5ef8ed6b4d584b1acde0d1d353cadde67aefe8dadd1632b47b"
+      ]
+    },
+    "ca": {
+      "path": "ca/dictionaries/ca",
+      "aff": [
+        52471,
+        "abcca353b16af2d91be51d68899f47e5076a47489d08f696717fbac44074ddb8"
+      ],
+      "dic": [
+        3086130,
+        "4838bb46776f5d82a3823aa7abb17cd00b9dc0c301d1b6d002e1ab6558fa07ca"
+      ]
+    },
+    "ckb": {
+      "path": "ckb/dictionaries/ckb",
+      "aff": [
+        125024,
+        "31cabc5b61b79b29847b05c13fb929d2677173eaec41abb94c3d1b6b5928eca9"
+      ],
+      "dic": [
+        713467,
+        "74c1ae8253874861d78d68f4a2ce187cac1c6f7c6d14e5345df7eda419af5c8c"
+      ]
+    },
+    "cs_CZ": {
+      "path": "cs_CZ/cs_CZ",
+      "aff": [
+        111575,
+        "7ecb20620ecd46ebd9c36f3f33e69dd4eda385cba5b2bb4e6bc396d910e297f7"
+      ],
+      "dic": [
+        3656362,
+        "d8e8c88c006fdae72dac8c85df11b0c99a773e05a4ab0fcbe92244876668ca74"
+      ]
+    },
+    "da_DK": {
+      "path": "da_DK/da_DK",
+      "aff": [
+        82864,
+        "ee4fe193d19b72aa64bc0d2b9bcdf44ee44f11d9b4e7dcf6da36fd0e91528561"
+      ],
+      "dic": [
+        3894244,
+        "298aabeca362ee2c71836c5c7748d22080a460bd7193e6fbd2471f27a70d0fd3"
+      ]
+    },
+    "de_AT": {
+      "path": "de/de_AT_frami",
+      "aff": [
+        19068,
+        "8b428f6215e36e145626e3d150cd0ffe273e1ad9a9ec0a1bbd31ee468ee39edc"
+      ],
+      "dic": [
+        4359309,
+        "d821e0a5a029b66df696c982a4cd55eb792139c33716ccbde364941db2448cbb"
+      ]
+    },
+    "de_CH": {
+      "path": "de/de_CH_frami",
+      "aff": [
+        19068,
+        "d86884be4c3f07e5e08057884856feabf2872b4e2f90a587a11376082bc4126b"
+      ],
+      "dic": [
+        4358308,
+        "80a4df38cdc3e16d2f042f8eba4a99668ab9c075662e4262c62f8bba46c7bd16"
+      ]
+    },
+    "de_DE": {
+      "path": "de/de_DE_frami",
+      "aff": [
+        19067,
+        "646bf3333ac69c23e9d794533ee5241d6f755c359e8fe10a648f87613743d594"
+      ],
+      "dic": [
+        4356903,
+        "4ca3c958b0e5545910999bc246f668840bf8ede3df8e5e6790d05edd5a586c38"
+      ]
+    },
+    "el_GR": {
+      "path": "el_GR/el_GR",
+      "aff": [
+        15647,
+        "868dfe13ad7d34251915a745e44d38542831463d56e60732ba3a5bc1dcca582a"
+      ],
+      "dic": [
+        10125390,
+        "e5b9b9c2cf05bbc59e03fe302b462dae85968f822f4fc219a8ed2879d6943720"
+      ]
+    },
+    "en_AU": {
+      "path": "en/en_AU",
+      "aff": [
+        3205,
+        "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e"
+      ],
+      "dic": [
+        554336,
+        "aa07c46571f306b79fc1bc534357ed357af15687381b26f891ba66e8a2caed89"
+      ]
+    },
+    "en_CA": {
+      "path": "en/en_CA",
+      "aff": [
+        3205,
+        "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e"
+      ],
+      "dic": [
+        551583,
+        "53096689870246a78fa408b1e7a8c49bc140bd466a84a384cfb509445fff7173"
+      ]
+    },
+    "en_GB": {
+      "path": "en/en_GB",
+      "aff": [
+        44158,
+        "0fd6ed120ef28957847d98ba5149b117e27116cf81b5aa36208453f6755a36fd"
+      ],
+      "dic": [
+        1230571,
+        "04e90f34f5263bf26780e9c4a442e9ad16584e227af49ddd1b3b21b01df5b29c"
+      ]
+    },
+    "en_US": {
+      "path": "en/en_US",
+      "aff": [
+        3205,
+        "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e"
+      ],
+      "dic": [
+        551762,
+        "f0b1a234bd178bdd01875b2a392a9647f888b8fe879f79c52aae62c2759b3647"
+      ]
+    },
+    "en_ZA": {
+      "path": "en/en_ZA",
+      "aff": [
+        43842,
+        "5ddaf2bd123df16cbb887adf7dd835593200d0454703c461714886833c9ddec9"
+      ],
+      "dic": [
+        998279,
+        "a438af6c6bfa9b25208d72c6ebf53507e178d6e6d285895e97870c36193433b1"
+      ]
+    },
+    "eo": {
+      "path": "eo/eo",
+      "aff": [
+        19129,
+        "28d48b2d17c9fd20ae9924f14dc2832c8277c9d03715f939957e2c93bcd767b1"
+      ],
+      "dic": [
+        377989,
+        "d3d8f84c7b5d6fcb348ce8c11b07c70e007c4b0075350d6bd796196419d42ac4"
+      ]
+    },
+    "es_AR": {
+      "path": "es/es_AR",
+      "aff": [
+        171527,
+        "e9a96514295f8664db270d024c345700ccb9410a384eb71aec0fe5f0931d8c70"
+      ],
+      "dic": [
+        707817,
+        "4fe3e193425bb3841ee218d36a9fc95d85b8daa8909363bdbba55a2f9f4e3d1d"
+      ]
+    },
+    "es_BO": {
+      "path": "es/es_BO",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        702886,
+        "c882b993a0ae83c94ab94c4b84a8f8300979e0e44fc4dceb2f15eaba521a30e7"
+      ]
+    },
+    "es_CL": {
+      "path": "es/es_CL",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        705568,
+        "e249a50ed9c9b939801bd2ba12099c9decb59217782c59fc65e7f72831b0b401"
+      ]
+    },
+    "es_CO": {
+      "path": "es/es_CO",
+      "aff": [
+        160081,
+        "243d5dc50b68261dd10118799724beb95a6c19d4f9d6848ebfc977430bf2f8e2"
+      ],
+      "dic": [
+        751422,
+        "10f5e38e1c6898194cd860c237b1569725f721eb5eb0705e3a7158c69652c226"
+      ]
+    },
+    "es_CR": {
+      "path": "es/es_CR",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        700936,
+        "073b27663394a297eb1c896419b5b5518bd5b345acfe244d00968433ad9709bd"
+      ]
+    },
+    "es_CU": {
+      "path": "es/es_CU",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        702808,
+        "3fc1bb0eeffdb99ec8851166453b8d32745da51e9d1036c689f2512dd22c887c"
+      ]
+    },
+    "es_DO": {
+      "path": "es/es_DO",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        699651,
+        "194293e1785b2a0ce9b8166cdc4164afebc1ef57db92305786b32350fcb13832"
+      ]
+    },
+    "es_EC": {
+      "path": "es/es_EC",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        701539,
+        "caeea1b6bb09c80ca1ff36c81a02ca868fe709f330ac4303806cbf1cd7a6bc0b"
+      ]
+    },
+    "es_ES": {
+      "path": "es/es_ES",
+      "aff": [
+        169202,
+        "e73a9bf8e1383f4986a5dc9e2fbed49371c0c61f511c626d15586bd433c1cad9"
+      ],
+      "dic": [
+        715989,
+        "6975dddec3d5d2c676069537bc67b4b5f786c65c5d4cf6703a82acf779ac9ec1"
+      ]
+    },
+    "es_GQ": {
+      "path": "es/es_GQ",
+      "aff": [
+        171524,
+        "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c"
+      ],
+      "dic": [
+        835304,
+        "967175eb16b2cccd8f1ed327098c279848840fff6fe0f729fcf614ec77c54380"
+      ]
+    },
+    "es_GT": {
+      "path": "es/es_GT",
+      "aff": [
+        162395,
+        "2cdfcb8d86b70090b3f23f2fe2b6d9d6cfa5f76c803fa8229c674af2b87e6adc"
+      ],
+      "dic": [
+        700565,
+        "f424e3546db88d36b38bbc735fd01126296a4f7500ca1368d7017fac561107e7"
+      ]
+    },
+    "es_HN": {
+      "path": "es/es_HN",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        702581,
+        "a1fa7c74a68cb4e7746bae221dd53a27467c320a1cdc2d712cf55926896ee28d"
+      ]
+    },
+    "es_MX": {
+      "path": "es/es_MX",
+      "aff": [
+        160081,
+        "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e"
+      ],
+      "dic": [
+        723507,
+        "44ce35af220962c68f97962776639bef271f7d90a85ba924b539a36e33315f82"
+      ]
+    },
+    "es_NI": {
+      "path": "es/es_NI",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        701487,
+        "4d7ecc54d369aab904733e64729fffa42413412e14e6a27a32f7fbd56e9161b9"
+      ]
+    },
+    "es_PA": {
+      "path": "es/es_PA",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        700221,
+        "bd87e7e25b776d8fe96c4197360909b41d45289ec91c7c47eb000948c04a3ae2"
+      ]
+    },
+    "es_PE": {
+      "path": "es/es_PE",
+      "aff": [
+        160081,
+        "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e"
+      ],
+      "dic": [
+        715404,
+        "1d810a0a319fee329000538cf4df76621bb71228172558b87490f8b9c19b9d75"
+      ]
+    },
+    "es_PH": {
+      "path": "es/es_PH",
+      "aff": [
+        171524,
+        "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c"
+      ],
+      "dic": [
+        797554,
+        "ce05ef779b88e398b9949cb873ee3cf0827685884116d48250d157f50faeb9b3"
+      ]
+    },
+    "es_PR": {
+      "path": "es/es_PR",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        699760,
+        "11e0815f41a25aac5d6871a13767b1c14a1c6ad5a7c40b359fc4c22f8297ff7f"
+      ]
+    },
+    "es_PY": {
+      "path": "es/es_PY",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        700375,
+        "f9a18929f9e5234bc4aba83df1744351156932cb47b77b2ed3358c3170bb41ff"
+      ]
+    },
+    "es_SV": {
+      "path": "es/es_SV",
+      "aff": [
+        162395,
+        "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea"
+      ],
+      "dic": [
+        700941,
+        "3a015f4469046d37806bf374c4d88149cdf570f467a60732f50d736f23d9cac5"
+      ]
+    },
+    "es_US": {
+      "path": "es/es_US",
+      "aff": [
+        171524,
+        "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c"
+      ],
+      "dic": [
+        696235,
+        "d46932a5c0ec3881fdf265333df4de45a73de51741baedcb5bb54d37b03979c8"
+      ]
+    },
+    "es_VE": {
+      "path": "es/es_VE",
+      "aff": [
+        160081,
+        "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e"
+      ],
+      "dic": [
+        704472,
+        "57eb3aa695c24e1f8f469ac86367b952194c08ee25bc2b761ba4681686ccc723"
+      ]
+    },
+    "et_EE": {
+      "path": "et_EE/et_EE",
+      "aff": [
+        236336,
+        "2fa53b7853762ec8c63ffa14b2d96d23433e3f2c2d3d218ad7c2461673099f95"
+      ],
+      "dic": [
+        4383841,
+        "cd1378434aefeaa8a31f49369dbf71caf4e6340badb5c2cf7a55820933ed4f13"
+      ]
+    },
+    "fa_IR": {
+      "path": "fa_IR/fa-IR",
+      "aff": [
+        5439,
+        "cf7cd88fa8658b9c1bae8196b34ee2ff52456f6ce7a44482c1f5063feb6d8768"
+      ],
+      "dic": [
+        2575990,
+        "314f31e059994f26e8016c834b14dfd10f74834b3f623a6040265b8f2a9dddab"
+      ]
+    },
+    "fr_FR": {
+      "path": "fr_FR/dictionaries/fr",
+      "aff": [
+        199870,
+        "c176610cd5dc4846806a65ddd029f422d87978bf58f224aa44222662a16a2de5"
+      ],
+      "dic": [
+        1236490,
+        "b78a868e31dd6e373b6c3217969afb898a9acde828a5e7ef97308da42218c88c"
+      ]
+    },
+    "gd_GB": {
+      "path": "gd_GB/gd_GB",
+      "aff": [
+        8228,
+        "591010736488b114404561fa54b91fe050dfe112dc9889500f64d7d7f0c2021d"
+      ],
+      "dic": [
+        4806682,
+        "536b17f893b49eff073c99fc0d6fb645129a68d3baf70f447f7f3c33478f0fb0"
+      ]
+    },
+    "gl_ES": {
+      "path": "gl/gl_ES",
+      "aff": [
+        1163541,
+        "76c848fc7704be8ea035926fb524b6379d572212f10eb8cb8e847e98442b2f3a"
+      ],
+      "dic": [
+        8325262,
+        "9c0b9128a73473fde3199e807a78252c39a3885db1d0db161a2b0fcd286c7a4b"
+      ]
+    },
+    "gu_IN": {
+      "path": "gu_IN/gu_IN",
+      "aff": [
+        174,
+        "79e7588cd644906e55b5cff8b78a47f285d94091f8d7d0e2855678caee4fdb26"
+      ],
+      "dic": [
+        3792870,
+        "6039093a92e927a1ff08b756bd5cb5a8ad50700254f6d07bb81d7f2ac50ac364"
+      ]
+    },
+    "gug": {
+      "path": "gug/gug",
+      "aff": [
+        154,
+        "0efffa1630f5f6c2b018361131ea542874b410da5d6ac914f74c2fbaf7e4a8ff"
+      ],
+      "dic": [
+        33689,
+        "b5fb898868ac74813b2cc157c01b10769c250806447bf120964269f5c74d2b00"
+      ]
+    },
+    "he_IL": {
+      "path": "he_IL/he_IL",
+      "aff": [
+        78883,
+        "6caf86b3a545be5614f135d33a48baa244a59aca43f051dda6173d5d9cbc7700"
+      ],
+      "dic": [
+        7796259,
+        "5f5331f90ed775bd527f6fb7ad1ead9a1b7d8ce46ad640c2387d9d1dc91d3058"
+      ]
+    },
+    "hi_IN": {
+      "path": "hi_IN/hi_IN",
+      "aff": [
+        12671,
+        "3ab96772dc3d1cdbec4141798efb8b7a091b92c9acbeb5dfd3c4998a5c508302"
+      ],
+      "dic": [
+        5004835,
+        "1e01f962a02638ef73e3f8de3c44bfd854f7059d31c9fa96cff0b73a2840f9d9"
+      ]
+    },
+    "hr_HR": {
+      "path": "hr_HR/hr_HR",
+      "aff": [
+        95802,
+        "b33461b41ec30851f901af70dc44a2be6d3ad90196ff2d5b01e60695d8182465"
+      ],
+      "dic": [
+        731819,
+        "9c517653968a69389ee240b658b12c9db3ea00ce5415086ab76ade5a725e469d"
+      ]
+    },
+    "hu_HU": {
+      "path": "hu_HU/hu_HU",
+      "aff": [
+        2316267,
+        "f3a2748dd535cfde2142ab17d0f7f8e4787b03fb25a60829c69ac8d493db4802"
+      ],
+      "dic": [
+        1786144,
+        "97293d670ad4a3b8e7eebef7e25c6e8e939b914c64b6b4672b2bf416b768f990"
+      ]
+    },
+    "id_ID": {
+      "path": "id/id_ID",
+      "aff": [
+        15274,
+        "c625d5b237a489c452cf1f9c666600103e8093667dff89e7030a24217995dc79"
+      ],
+      "dic": [
+        453700,
+        "775ff17a52801f3d2ee80120952fb44cc9bac6c3cf61740de775e439851a5803"
+      ]
+    },
+    "is": {
+      "path": "is/is",
+      "aff": [
+        309734,
+        "0168050c64a369c55b5aeb61f9dfe484d2aa7512d78bb3fa36779ea24b467c50"
+      ],
+      "dic": [
+        2454138,
+        "8447594fd7eb1d6d43725c4ca49b00d3f00c4c4f3ac2f2b6dfe3f56eb211d280"
+      ]
+    },
+    "it_IT": {
+      "path": "it_IT/it_IT",
+      "aff": [
+        70054,
+        "951afaa19272f13555b8823e8bcf9ccf78f8fe1a07835bdfb912ab3e4d537c2b"
+      ],
+      "dic": [
+        1295083,
+        "bae1e3501dcd2a923669592493b3fde6c02aae7c7aab83bf5e5b49077e73dd64"
+      ]
+    },
+    "kmr_Latn": {
+      "path": "kmr_Latn/kmr_Latn",
+      "aff": [
+        5500,
+        "b44ac28cf8d347dd1c4969f6960a1238782f7450ea8a8987c1c1d2ffad363f4b"
+      ],
+      "dic": [
+        41578,
+        "320690aec9deacca4f2cbb00ab661aebb1b188d3d1613f32aaca68b0dc23af91"
+      ]
+    },
+    "kn_IN": {
+      "path": "kn_IN/kn_IN",
+      "aff": [
+        9374,
+        "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a"
+      ],
+      "dic": [
+        94099,
+        "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
+      ]
+    },
+    "ko_KR": {
+      "path": "ko_KR/ko_KR",
+      "aff": [
+        11094418,
+        "43a984d8f1e2309490b69cfde31832d217a0b31164c67661e293efc096083688"
+      ],
+      "dic": [
+        2864524,
+        "14117a72811ed6a083ed374ceb728b0846a689da6f4dbfe0a84d3b3bce124e80"
+      ]
+    },
+    "lij_IT": {
+      "path": "lij_IT/lij_IT",
+      "aff": [
+        29638,
+        "8b8c82ec1b5eb8d09354e64c7bc1865ed4ede38424dea05772f1d01942164e80"
+      ],
+      "dic": [
+        535959,
+        "0d8e013aa472f8baa591e7746517c7753ba0758ffaa67d166eecfac6b8900c6b"
+      ]
+    },
+    "lo_LA": {
+      "path": "lo_LA/lo_LA",
+      "aff": [
+        10,
+        "7f6d7c55043d4b09d0a4380720847457b7954048bf1dac70512593006bae8c37"
+      ],
+      "dic": [
+        671495,
+        "766af9e9e114e70702bb9c1491b9057f7ae9f9eaa9745288d4a93aa702e7e018"
+      ]
+    },
+    "lt_LT": {
+      "path": "lt_LT/lt",
+      "aff": [
+        99714,
+        "79c6f8304490d1c8b27ec93e509b2f635d9bb21d45a2d41c15162b18c8ff897c"
+      ],
+      "dic": [
+        1181184,
+        "a751750b040623cf408cf1a3b6f6336141b55ac9519e54068dbeaa52eb395ccd"
+      ]
+    },
+    "lv_LV": {
+      "path": "lv_LV/lv_LV",
+      "aff": [
+        130475,
+        "a11f646c6905d6c96f3218ada4a6cf84129c9e6169720ac1a17f1707940a2890"
+      ],
+      "dic": [
+        1844831,
+        "bf7d054e28bc5e44df19410f3ed9d5fd8d6a4d8c051676650388c4e8d65c3148"
+      ]
+    },
+    "mn_MN": {
+      "path": "mn_MN/mn_MN",
+      "aff": [
+        519162,
+        "042c47f606cf9448b4a57607aedb343860c614212afe4cdb0bd91601fc6d4a4f"
+      ],
+      "dic": [
+        18075185,
+        "acf71f26468b68d3fd3254e7354032b3cd0603ed5db1fa93bffe144eb73439bb"
+      ]
+    },
+    "mr_IN": {
+      "path": "mr_IN/mr_IN",
+      "aff": [
+        30158,
+        "f870dde7dc0e50b15467b159c3c4c893c339936f1aa3642a4ab3303a13510ed9"
+      ],
+      "dic": [
+        1036511,
+        "fe1112d88208b928dc2cca76f18bc3161b99c67b483778ed67fe5877461eb25a"
+      ]
+    },
+    "ne_NP": {
+      "path": "ne_NP/ne_NP",
+      "aff": [
+        14162,
+        "ab53d76a82da5229d484ce0d4c892f6c1ffba5fddeb7bac73685cbf590ae130d"
+      ],
+      "dic": [
+        874372,
+        "f3e8877d0f7f12c3ab7ef812388a77c20a9fcd3f8cc24d973709ec517150598d"
+      ]
+    },
+    "nl_NL": {
+      "path": "nl_NL/nl_NL",
+      "aff": [
+        46557,
+        "f0233d4f721f4661cf5f4d05ed2739549322bf3b6b66764b55a38257e1e16e6f"
+      ],
+      "dic": [
+        2488246,
+        "bc28af45307700a9927ad5719184da44dfd7eed4f707b8c1477f6d8a21b586a6"
+      ]
+    },
+    "nb_NO": {
+      "path": "no/nb_NO",
+      "aff": [
+        17382,
+        "b9e828538222b3580d8adb4660d5bae9bc1fbe42e7c21fd3e01970efed96b4f8"
+      ],
+      "dic": [
+        9336265,
+        "aadaf9ea6b437b4edada54a2084e1c8dc00029addc6dfb4e15637f8e798dacc1"
+      ]
+    },
+    "nn_NO": {
+      "path": "no/nn_NO",
+      "aff": [
+        13616,
+        "454f0bf09e6581ca8e153c245a6136bec15e954f752d930ad32fedeb012ce5de"
+      ],
+      "dic": [
+        6467674,
+        "9173f6b9e943cea8e3a2097b7c1cd67e09a0839cb85dfaad9114d7fc2c313c81"
+      ]
+    },
+    "oc_FR": {
+      "path": "oc_FR/oc_FR",
+      "aff": [
+        21385,
+        "db43c5918b7e71ffc6e8ab1cd6e5951adbede6cffdbfc3ea9e8c67356edb17d1"
+      ],
+      "dic": [
+        2766428,
+        "b92d24a16fcd4e38a2899a9f1e4ed40afa7384b21101530cbc6269f094261cf3"
+      ]
+    },
+    "or_IN": {
+      "path": "or_IN/or_IN",
+      "aff": [
+        30535,
+        "cfe4f1e6052b6f10c37d3970149fda735eac10832f9f617939d40bbcfacb82c3"
+      ],
+      "dic": [
+        21458,
+        "acb203a3153189edd4eec89f0d9bdf7929fdd8fa90c53aaba0031366f0579130"
+      ]
+    },
+    "pa_IN": {
+      "path": "pa_IN/pa_IN",
+      "aff": [
+        2513,
+        "fff90e3f46c11a50f887df1beb815eab9687bea2c67ceef9bb21d5151bea11b7"
+      ],
+      "dic": [
+        37108,
+        "d164c74799990d6142e5976f88d6a57016f5e2609eef0fa36d2711093ffffc25"
+      ]
+    },
+    "pl_PL": {
+      "path": "pl_PL/pl_PL",
+      "aff": [
+        257542,
+        "82973651651aa930335c865b339b98db376ca3dbf3a661b70b9eeb71fdf41dca"
+      ],
+      "dic": [
+        5252096,
+        "c0848440599eb88e5aca500418d5f389e562ec2c157b63dbe39d354658ffba49"
+      ]
+    },
+    "pt_BR": {
+      "path": "pt_BR/pt_BR",
+      "aff": [
+        979792,
+        "21d8ad2a769a60e17e2b5ea4ef11d4d593a58b9e2a82d642ef82d6a4c5523865"
+      ],
+      "dic": [
+        4477695,
+        "a38bfb26b68ece2834e79fe83e48d5792652970ace12db89d1b9674bf9933183"
+      ]
+    },
+    "pt_PT": {
+      "path": "pt_PT/pt_PT",
+      "aff": [
+        95089,
+        "975a209fcc892cb382fa5f34a28c391a39668661ce373ae071287809c5fcae24"
+      ],
+      "dic": [
+        1485977,
+        "e29ba2d7aa8a2ad43e9cb46ac6473064b661545c87002aea90e18899d98d3cc9"
+      ]
+    },
+    "ro_RO": {
+      "path": "ro/ro_RO",
+      "aff": [
+        55195,
+        "0c83a02f0ac5202c068e60e1aef5ce99e13d7f6c92ae8e68ca8b9e06829edfd1"
+      ],
+      "dic": [
+        2202394,
+        "c26a9356f598a0ae89e7be650f6bdd9ba70acce66b41d7ab14c0c68639b6ed33"
+      ]
+    },
+    "ru_RU": {
+      "path": "ru_RU/ru_RU",
+      "aff": [
+        71236,
+        "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7"
+      ],
+      "dic": [
+        3473191,
+        "f6047416a0204adbecf3a451b874ec8a97ee37e2cbc714466ef04d8dbcc0d6fc"
+      ]
+    },
+    "sa_IN": {
+      "path": "sa_IN/sa_IN",
+      "aff": [
+        7394,
+        "fd3ebb54bb62f4bd26fc2487cd14dbd88055043c28c815ee3d746159c4e5157e"
+      ],
+      "dic": [
+        15529706,
+        "3d32db3b53c46d1fb93e1441ec8118b4d172bfe63dca38ab6cfee98aa79a593d"
+      ]
+    },
+    "si_LK": {
+      "path": "si_LK/si_LK",
+      "aff": [
+        197175,
+        "d188ccc49f06ce50ccb80ab9f3d08808dfb5caeb039c09cde55c8664ca6d8643"
+      ],
+      "dic": [
+        851377,
+        "d6ce8cef2bbf184459bb3073d2ddc246afa914efaf8fc438b32e8d7724abfcfd"
+      ]
+    },
+    "sk_SK": {
+      "path": "sk_SK/sk_SK",
+      "aff": [
+        225271,
+        "af67bbe8ea9dea74968ec01acd266b3f74177ca087ee6eb7898c576e0aef7a3d"
+      ],
+      "dic": [
+        3362212,
+        "3e3dbd5c6af8431a3a47652c69692f3f86d0cd82deb4418e49a057a33ef56063"
+      ]
+    },
+    "sl_SI": {
+      "path": "sl_SI/sl_SI",
+      "aff": [
+        14730,
+        "3cb3e84824959928c8004e07b37b9d2bcb84176095f514e134f006dbb14a0beb"
+      ],
+      "dic": [
+        2967766,
+        "e157aabf1a20d21f639d04cf79f019ff1a3eb623c6780a726ffa4293787fa0ab"
+      ]
+    },
+    "sq_AL": {
+      "path": "sq_AL/sq_AL",
+      "aff": [
+        7764,
+        "d20b6a23431d28fe6d4e6327eedf846dbed1c3ffbb9574fdcfed4ec308422010"
+      ],
+      "dic": [
+        2726785,
+        "8fba63fcf7320910803739cc2f0475224a7e8f38f696963d0968e6122a7c0343"
+      ]
+    },
+    "sr_Latn": {
+      "path": "sr/sr-Latn",
+      "aff": [
+        684540,
+        "38b99cae0005ff20b015d829580a0f3533ffabc1f889a54144a74e90069548e6"
+      ],
+      "dic": [
+        3817505,
+        "f51950195e5bd0aaf155d3488517d4dbc4c8fbc772ecbafbf9131e69a257b1ff"
+      ]
+    },
+    "sr": {
+      "path": "sr/sr",
+      "aff": [
+        901060,
+        "068bd94a48136ceb577a5a794097024af6ab7fbd82a6f75cad0531cc3bb92e0a"
+      ],
+      "dic": [
+        5878745,
+        "48f4590eb63c2337a53c5a3b89b9071a80ee0d13d786c639a66744ce53803c20"
+      ]
+    },
+    "sv_FI": {
+      "path": "sv_SE/dictionaries/sv_FI",
+      "aff": [
+        18583,
+        "cf50fb4860a4b839011e08c580459bb45fe018ca5a4e1c3b80ac69d9e47d31a8"
+      ],
+      "dic": [
+        2339367,
+        "3a2ee52ff2d9cbac633cf2400b3a0afef1804d0c75894b273ee18a8fd397b9d3"
+      ]
+    },
+    "sv_SE": {
+      "path": "sv_SE/dictionaries/sv_SE",
+      "aff": [
+        18582,
+        "97fc1a3cd998f62ba48366ac13398b919a17e991cb69115fa60bb861093406b9"
+      ],
+      "dic": [
+        3938932,
+        "bd44b19cd8c061fb1d2504dc676adc3a68d41a866c99d10c8163fc396049fcad"
+      ]
+    },
+    "sw_TZ": {
+      "path": "sw_TZ/sw_TZ",
+      "aff": [
+        974,
+        "1626aaf2b428ebcc6112abe742e95d4ebcc6576af65fad3ba2d32ddb403f3049"
+      ],
+      "dic": [
+        630844,
+        "e17d7c89fc5479198692d73aef8c23edd20d441347311a79befd67f79be62c28"
+      ]
+    },
+    "te_IN": {
+      "path": "te_IN/te_IN",
+      "aff": [
+        160,
+        "24883e46a03ebb381f40ce2c0ae59c30c6e3e14808de224c0005935bf3565b1e"
+      ],
+      "dic": [
+        3402272,
+        "d8f2eb5301199b1e8874545c9ffc5058fc1d2cc76ea1fdf0765338501906b719"
+      ]
+    },
+    "th_TH": {
+      "path": "th_TH/th_TH",
+      "aff": [
+        1555,
+        "a99ba46a0899a9155cd0d4f7f823ef9f5686281220ae2eb355c8b576d166e243"
+      ],
+      "dic": [
+        1239954,
+        "42e9f145eb6744a3a24c498e143229a7ce7fb2cb67c8e8e94b42fde808dbf28f"
+      ]
+    },
+    "tr_TR": {
+      "path": "tr_TR/tr_TR",
+      "aff": [
+        2283891,
+        "a04a227b2ee45574000b876a1afa982e3436d49ebb97a7a796ddc5ec0cc8191b"
+      ],
+      "dic": [
+        36136702,
+        "48e5352c5770956b24f355265aef7649b25bcb4d933c0b254ea8b419c241f4bd"
+      ]
+    },
+    "uk_UA": {
+      "path": "uk_UA/uk_UA",
+      "aff": [
+        211759,
+        "2219dd15e9802adebc45722c60943b1472640260491af38dd3e43b07e75585e6"
+      ],
+      "dic": [
+        8919324,
+        "2e5a9e67be63bdb089b3459addb5d71113319d13768e277bcae20f3cc1ad5a93"
+      ]
+    },
+    "vi_VN": {
+      "path": "vi/vi_VN",
+      "aff": [
+        788,
+        "b58b31ba3cfbf1c5a3730f2cceb8652604180770020f291d2cf6c6fecc9721f4"
+      ],
+      "dic": [
+        39852,
+        "21d59c8385d2ac8d708bc5dfe83b62753d7769a8b2c9c38d319ce5c57bfba0c7"
+      ]
+    }
+  }
+}

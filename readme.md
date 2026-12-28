@@ -1,64 +1,129 @@
-# Information
+# Spellcheck 2.0 for NVDA
 
-- authors: Fawaz Abdulrahman<fawaz.ar94@gmail.com> & Musharraf Omer<ibnomer2011@hotmail.com>
-- version: 1.1
-- [download](https://github.com/blindpandas/spellcheck/releases/download/v1.1/spellcheck-1.1.nvda-addon)
+Select text in an editor and press **NVDA+Alt+S**. Spellcheck checks the selection locally and lets you review each spelling error before changing anything. It works even when an editor has no accessible spellchecker.
 
-## functionality
+Spellcheck 2.0 requires NVDA 2026.1 or later on 64-bit Windows (x64). English and Arabic dictionaries are included. You can download dictionaries for other languages directly from Spellcheck.
 
-the purpose of the addon is to find and correct the spelling errors quickly in a written text; additionally, you can create a list of words called personal dictionary; the words in which will be added to the suggestions list of the misspelled words.
+## Install or upgrade
 
+Open **spellcheck-2.0.0.nvda-addon** with NVDA running, confirm installation and restart NVDA when prompted. If upgrading from an earlier version, keep your NVDA configuration folder. Spellcheck reuses personal word lists and verified dictionaries. It may ask to download a fresh copy of an older dictionary.
 
-## usage
+## Review a selection
 
-- select some text using the normal selection keys, such as Control + a for selecting all.
-- press NVDA+Alt+s to invoke the addon interface.
-- the spellcheck will be done based on your current keyboard input.
-- alternatively, you can pick a language manually by pressing NVDA+ALT+SHIFT+L.
-- if there are no errors, a message will be announced indicating that there are no spelling mistakes.
-- in case there are errors, use right and left arrows to navigate among the misspelled words, and enter or down arrow to bring up the suggestion menu. 
-- navigate among the suggestions with up and down arrow, then enter to pick a suggestion. The NVDA will announce the chosen suggestion for each error while navigating among them with left and right arrows. 
-- while navigating among the errors with right and left arrows, you can press backspace to remove a chosen suggestion.
-- when done, press Control + r to replace the chosen suggestions in the selected text.
-- in addition to replacing the words, control+r also adds the word to the personal dictionary if you had picked that option.
+Spellcheck 1.x used a simulated NVDA menu. In version 2.0, errors and suggestions appear in a standard Windows dialog with a visible list and buttons. The familiar keyboard shortcuts still work.
 
-### personal dictionary
+1. Select the text you want to check and press **NVDA+Alt+S**. If Spellcheck finds errors, the window title gives the total and focus moves to the first error.
+2. Use **Left Arrow** and **Right Arrow** to move between errors. Press **Ctrl+Shift+S** to hear the surrounding text.
+3. Press **Enter** or **Down Arrow** to open the suggestions. Then use **Up Arrow** and **Down Arrow** to browse them. Press **Enter** to accept a suggestion or **Escape** to return to the errors list without choosing one.
+4. In either list, press **Ctrl+Shift+P** to have NVDA spell out the current word or suggestion. You can also use NVDA's review cursor to read the current navigator object character by character.
+5. To undo a choice before applying it, return to that error and press **Backspace**. You can then choose a different correction or leave the word unchanged.
+6. When you finish, press **Ctrl+R** to apply your changes, **Ctrl+C** to copy the corrected text or **Escape** from the errors list to cancel. You can also press **Tab** to move to **Apply**, **Copy** or **Cancel**, then press **Enter**.
 
-in the suggestions' menu, there is an option to add the word to the personal dictionary. The next time you look for a similar misspelling word, the personal dictionary words will appear in the suggestions list in addition to the normal dictionary.
-For instance, if you added the word "Fawaz" to the personal dictionary, the next time if you typed "Fawz", "Fawaz" would be among the given suggestions.
-You can remove any word that has been added to the personal dictionary by editing the file (language tag).dic which can be found in the spellcheck_dic folder in the user configuration folder of the NVDA. 
-That is for the installed version appdata/roaming/nvda and for the portable version user config folder.
-the file name for the US English would be en_US.dic.
+### If the word is already correct
 
-### Ignore for this session
+The last two options in the suggestions list let you keep the original spelling.
 
-The option before last in the suggestion menu is ignore for this session. So if there is a word which raises a spelling error, and you want it to be left out from being spellchecked, you can use this choice (Ignore for this session).
-for example: if the text was "hello users of nvda, we hope you are having a wonderful time with nvda and its add-ons. Unquestionably, nvda is an amazing screen reader.", if you added nvda to ignore for this session, the number of errors will reduce from 4 to one, the remaining one would be "addons". In other words, all "nvda" will be removed from the list of errors for that session.
+- **Ignore for this session** skips every exact match for that word in this review.
+- **Add to dictionary** marks the word for your personal dictionary. Press **Ctrl+R** to save it so Spellcheck recognizes it in future checks.
 
+For example, if Spellcheck flags a correctly spelled surname, choose **Add to dictionary** for the surname and press **Ctrl+R**. If you haven't accepted any corrections, the text in your editor stays exactly as it is.
 
-## Support for Other languages
+### Apply or copy
 
-The addon comes with the English dictionary by default, which will be installed with your permission while installing the addon.
-The spell check will be done depending on the keyboard input language. However, if the dictionary hasn't been installed previously, NVDA will prompt you to install the dictionary of that language. Once you click yes, the dictionary will be installed, and you can spellcheck in that language now on.
-Additionally, you can press NVDA+ALT+SHIFT+L to bring up a list of languages where you can select a language manually and download the dictionary if it hasn't been downloaded previously or perform spell check in that language. press the same shortcut once more to return to the previous method, which is checking based on the keyboard input.
+**Apply (Ctrl+R)** saves the words you marked for your personal dictionary. In supported Windows Edit and RichEdit fields, it replaces your selection without changing your clipboard. Check the formatting afterward, especially if your selection included different fonts or styles.
 
+**Copy (Ctrl+C)** copies the corrected text as plain text, including line breaks. Copying leaves the original text unchanged and does not save words to your personal dictionary. To paste manually, check that the original text is still selected, then press **Ctrl+V**.
 
-## notes
+### Hear the surrounding text
 
-- closing the addon interface with the escape key will discard all the changes; nothing will be saved.
-- even if you only want to add words to the personal dictionary without replacing any text, you must press control+r for these words to be added to the personal dictionary.
-- you can change the launching addon hotkey (NVDA+alt+s), executing the action hotkey (control+r), and manual language selection hotkey (NVDA+Alt+SHIFT+L) from the input gestures dialog.
+Press **Ctrl+Shift+S** in either list to hear the original sentence containing the error. Spellcheck reads only within your selection, up to 300 characters on each side of the error. It uses punctuation and line breaks to find sentence boundaries, so an abbreviation may shorten what you hear.
 
+## Spellcheck in a browser
 
-## keyboard hotkeys
+Select text in a web editor, press **NVDA+Alt+S** and review the suggestions as you would in any other application. When you press **Ctrl+R** or choose **Apply**, Spellcheck tries to paste your corrections over the selection because it can't replace the text directly in a browser.
 
-- NVDA+alt+s to activate the addon. (Can be changed from the input gestures).
-- right and left arrows to navigate between the words with spelling errors.
-- enter or down-arrow to bring up the suggestion’s menu. 
-- up and down arrow to navigate between suggestions. 
-- enter to choose a suggestion.
-- backspace to remove a chosen suggestion.
-- control + c to copy the corrected text to the clipboard without replacing the selected text.
-- control + r to replace the selected suggestions in the text field. (Can be changed from input gestures).
-- escape to close both the suggestions menu and misspelled words menu.
-- NVDA+Alt+SHIFT+L to select a language manually (can be changed from input gestures).
+In supported fields, the review window asks you to confirm. Choosing **Paste** replaces your clipboard contents with the corrected plain text and leaves it there after pasting. Press **Escape** or choose **Back to review** to return to your corrections without pasting.
+
+To skip the prompt on future checks, select **Don't ask again in this profile** and choose **Paste**. This applies across websites that use the same NVDA profile. To turn the prompt back on, enable **Ask before pasting corrections in a browser** under **NVDA Settings → Spellcheck**.
+
+Pasting usually worked in our tests, but results varied between websites, even in the same browser. Plain text can lose formatting, links and images, so check the result before sending or posting.
+
+**If pasting is unavailable or the original text hasn't changed**, paste manually. Press **Ctrl+C** in the review window to copy your corrections. If the window closed after you chose **Paste**, the corrections are already on your clipboard. Make sure the original text is still selected, then press **Ctrl+V**.
+
+If you run into a problem, please [tell us about it on GitHub](https://github.com/blindpandas/spellcheck/issues). Include the website, browser, NVDA version and what happened. Leave out private text. Your feedback helps us improve browser support in future updates.
+
+## Spellcheck language
+
+- **NVDA+Alt+Shift+S** reports the current spelling language without changing it.
+- **NVDA+Alt+Shift+L** lets you choose a temporary language. Press it again to go back to following your keyboard. If you set a fixed language in NVDA Settings, Spellcheck returns to that language instead. Restarting NVDA also clears the temporary choice.
+- **NVDA+Alt+Shift+K** lets you assign a spelling language to the current combination of Windows input language and keyboard layout.
+
+You can change the four shortcuts that start with **NVDA+Alt** under **NVDA Preferences → Input Gestures → Spellcheck**. If the review window is open, finish or cancel the review first.
+
+### Find and download language dictionaries
+
+Type a name or language code at your own pace. For example, **eng** filters English variants, **eng us** finds US English and **de-DE** finds German (Germany). Search accepts localized names and English names where available. After a short pause, NVDA announces the number of matches and the highlighted result.
+
+Press **Down Arrow** to browse results or **Enter** to accept the highlighted result directly. **Ctrl+F** returns to Search and selects your query. Press **Backspace** to clear it. **Escape** cancels.
+
+When you reopen the list with **NVDA+Alt+Shift+L**, your last choice is highlighted. When you open **Spelling language** in NVDA Settings, the list highlights the language set for the current NVDA profile, or **Follow keyboard language** if you use automatic detection.
+
+Downloaded dictionaries appear first, followed by verified older dictionaries, included dictionaries and languages that need a download. On first use, confirm the download if prompted. If a check was interrupted by a download, select your text and run Spellcheck again.
+
+To remove a download, go to **NVDA Settings → Spellcheck → Spelling language**. Select a downloaded dictionary, press **Tab** to reach **Remove downloaded dictionary** and confirm. The download is removed immediately. Your personal words are kept. Older files and included dictionaries cannot be removed here.
+
+### Keyboard detection and profiles
+
+By default, Spellcheck follows the Windows input language. Under **NVDA Settings → Spellcheck**, you can choose a fixed spelling language or leave **Follow keyboard language** selected. You can also turn sounds on or off. NVDA configuration profiles can apply different settings in different applications.
+
+Windows sometimes pairs one input language with a different layout. For example, English (UK) may use a German layout. Enable **Prefer recognized keyboard layouts over input languages** on the main Spellcheck panel to follow the layout. If Spellcheck cannot identify a supported dictionary from the layout, it tries the input language. If both are inconclusive, it asks you to choose.
+
+### Assign a dictionary to one keyboard
+
+1. Switch to the keyboard layout you want to use in your editor and press **NVDA+Alt+Shift+K**.
+2. Press **Down Arrow** to hear the highlighted dictionary or search for another one. Press **Enter** to confirm. To remove an assignment, select **Automatic detection** at the top.
+3. Press **NVDA+Alt+Shift+S** in your editor to verify the result.
+
+To manage several keyboards, open **NVDA Settings → Spellcheck → Keyboard language mappings**. Press **Enter** on a keyboard to choose its dictionary. **Use automatic detection** clears its mapping. Confirm the dialog and apply Settings.
+
+A temporary language takes priority over a fixed profile language, followed by a keyboard mapping and automatic detection. The keyboard shortcut updates the active NVDA profile immediately. Mappings follow NVDA's configuration saving preferences and leave Windows settings unchanged.
+
+## Personal dictionaries
+
+Open **NVDA Settings → Spellcheck → Manage personal dictionary**. Choose the exact language and region. You can manage words without changing the active spelling language or downloading a dictionary.
+
+- Type part of a word to filter the list. Search ignores case. Press **Down Arrow** to browse or **Ctrl+F** to return to Search.
+- Type one whole word of up to 128 characters and activate **Add word**.
+- Press **Delete** in the list or activate **Remove word** and confirm. Press **Escape** to close the manager.
+
+Manager changes are saved immediately for all profiles, even if you cancel Settings. They take effect on the next check. Word lists are UTF-8 files in **spellcheck_dictionaries** under the NVDA configuration folder. Existing exclusions in **.exc** files take priority.
+
+## Privacy and limits
+
+Spellcheck checks selected text on your computer. It does not monitor typing or send text or personal words to a server. Optional dictionary downloads contact LibreOffice's repository on GitHub, revealing the requested dictionary and your network address to the host.
+
+Protected fields and locked screens are excluded. Select up to 250,000 characters and review up to 5,000 errors at a time. Use smaller sections for longer documents. For words longer than 128 characters, the review shows and reads the beginning and end with an ellipsis in between. The original text stays intact.
+
+## What's new
+
+### Version 2.0
+
+- Spellcheck now works with 64-bit NVDA, starting with NVDA 2026.1.
+- The new review window shows the total number of errors and lets you use NVDA's review cursor to inspect errors and suggestions.
+- Press **Ctrl+Shift+S** to hear an error in context or **Ctrl+Shift+P** to spell out a word or suggestion.
+- Correct individual occurrences of a word while preserving the spaces and line breaks around them.
+- Find dictionaries by language name or code, see which ones are already available and remove downloaded dictionaries.
+- Press **NVDA+Alt+Shift+S** to hear the active spelling language. You can also assign dictionaries to keyboard layouts and choose a different spelling language for each NVDA profile.
+- Add, find and remove personal words in NVDA Settings.
+
+## Authors and support
+
+Fawaz Abdul Rahman and Musharraf Omer created Spellcheck. Thanks to the Blind Pandas team, Quin and all our contributors. We especially appreciate hmdqr's work on preserving whitespace and spelling words aloud.
+
+We thank everyone who has translated, reviewed or updated Spellcheck's interface and documentation.
+
+[Report a problem](https://github.com/blindpandas/spellcheck/issues). Include your NVDA version, application and steps to reproduce it. Please leave out private text.
+
+Spellcheck is distributed under the GNU General Public License version 2. The package includes license notices for Hunspell, dictionaries and other components.
+
+<!-- Updated for Spellcheck 2.0 on 2026-12-27. -->

@@ -2,13 +2,23 @@ addon/doc/*.css
 addon/doc/en/
 *_docHandler.py
 *.html
-*.ini
+manifest.ini
 *.mo
 *.pot
 *.py[co]
 *.nvda-addon
 .sconsign.dblite
+/[0-9]*.[0-9]*.[0-9]*.json
+*.egg-info
+dist/
+build/
 
-# pip related stuff
-Pipfile
-Pipfile.lock
+/.work/
+__pycache__/
+.ruff_cache/
+/.venv/
+
+# Local development reports and packaged source tree
+/Spellcheck-assessment.md
+/Spellcheck-review-beta-7.md
+/native-source/
