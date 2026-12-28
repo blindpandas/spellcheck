@@ -1,0 +1,528 @@
+# Spellcheck for NVDA. Distributed under the same license as Spellcheck.
+# Updated for Spellcheck 2.0 on 2026-12-27. Original translation credits retained below.
+msgid ""
+msgstr ""
+"Project-Id-Version: Spellcheck 2.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/blindpandas/spellcheck/issues\n"
+"POT-Creation-Date: 2026-12-27 13:15+0100\n"
+"PO-Revision-Date: 2026-12-27 13:15+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.4.2\n"
+
+#. Translators: Name of this NVDA add-on.
+#: addon/globalPlugins/spellcheck/__init__.py:35
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:51
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:439 buildVars.py:8
+msgid "Spellcheck"
+msgstr "Corrector ortográfico"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:61
+msgid "&Prefer recognized keyboard layouts over input languages"
+msgstr ""
+"&Preferir las distribuciones de teclado reconocidas a los idiomas de entrada"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:64
+msgid "&Keyboard language mappings…"
+msgstr "Asignaciones de idioma del &teclado…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:66
+msgid "&Manage personal dictionary…"
+msgstr "&Gestionar diccionario personal…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:70
+msgid "Play &sounds when opening review and replacing text"
+msgstr "Reproducir &sonidos al abrir la revisión y sustituir texto"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:77
+msgid "Spelling &language"
+msgstr "&Idioma de revisión"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:79
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:345
+msgid "Follow keyboard language"
+msgstr "Seguir el idioma del teclado"
+
+#: addon/globalPlugins/spellcheck/__init__.py:386
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:114
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:332
+msgid "Could not read the dictionary."
+msgstr "No se pudo leer el diccionario."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:137
+msgid "Keyboard language mappings"
+msgstr "Asignaciones de idioma del teclado"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:152
+msgid ""
+"Mappings apply when following the keyboard. Temporary and fixed profile "
+"languages take priority."
+msgstr ""
+"Las asignaciones se aplican al seguir el teclado. El idioma temporal y el "
+"idioma fijo del perfil tienen prioridad."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:157
+msgid "&Keyboards"
+msgstr "&Teclados"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:158
+msgid "&Choose spelling language…"
+msgstr "&Elegir idioma de revisión…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:159
+msgid "&Use automatic detection"
+msgstr "&Usar detección automática"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:180
+msgid "Not loaded"
+msgstr "Sin cargar"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:181
+msgid "Mapped"
+msgstr "Asignado"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:181
+msgid "Automatic"
+msgstr "Automático"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:182
+msgid "Ask when checking"
+msgstr "Preguntar al revisar"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:260
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:265
+msgid "Choose Spellcheck Language"
+msgstr "Elija el idioma del corrector ortográfico"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:280
+msgid "Downloaded"
+msgstr "Descargado"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:281
+msgid "Available locally"
+msgstr "Disponible localmente"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:282
+msgid "Included"
+msgstr "Incluido"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:283
+msgid "Download required"
+msgstr "Requiere descarga"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:284
+msgid "Reinstall Spellcheck"
+msgstr "Reinstala el corrector"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:289
+msgid "Search by language or &code"
+msgstr "Buscar por idioma o &código"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:291
+msgid "&Languages"
+msgstr "&Idiomas"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:292
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:454
+msgid "Checking dictionaries…"
+msgstr "Comprobando diccionarios…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:295
+msgid "&Remove downloaded dictionary…"
+msgstr "&Eliminar diccionario descargado…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:345
+msgid "Automatic detection"
+msgstr "Detección automática"
+
+#. Translators: Number of entries matching the search field.
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:375
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:521
+msgid "Matches: {count}"
+msgstr "Resultados: {count}"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:377
+msgid "No matching languages"
+msgstr "No hay idiomas coincidentes"
+
+#. Translators: This operation only removes the downloaded files for one
+#. language.
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:435
+msgid "Remove the {lang} download now? Personal words will be kept."
+msgstr ""
+"¿Eliminar ahora la descarga de {lang}? Se conservarán tus palabras "
+"personales."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:446
+msgid "Could not remove the dictionary."
+msgstr "No se pudo eliminar el diccionario."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:456
+msgid "Dictionary removed."
+msgstr "Diccionario eliminado."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:479
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:558
+msgid "Personal dictionary"
+msgstr "Diccionario personal"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:482
+msgid "Changes are saved immediately for all profiles."
+msgstr "Los cambios se guardan de inmediato para todos los perfiles."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:484
+msgid "&Search or type a new word"
+msgstr "&Buscar o escribir una palabra nueva"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:486
+msgid "&Words"
+msgstr "&Palabras"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:488
+msgid "&Add word"
+msgstr "&Añadir palabra"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:489
+msgid "&Remove word…"
+msgstr "&Eliminar palabra…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:533
+msgid "Enter one word of up to 128 characters."
+msgstr "Introduce una sola palabra de hasta 128 caracteres."
+
+#: addon/globalPlugins/spellcheck/__init__.py:496
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:540
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:737
+msgid "This word is on the exclusion list."
+msgstr "Esta palabra está en la lista de exclusiones."
+
+#: addon/globalPlugins/spellcheck/__init__.py:499
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:543
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:566
+msgid "Personal words could not be saved."
+msgstr "No se pudieron guardar las palabras personales."
+
+#: addon/globalPlugins/spellcheck/__init__.py:501
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:548
+msgid "Added to personal dictionary"
+msgstr "Agregado al diccionario personal"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:548
+msgid "Word already in personal dictionary"
+msgstr "La palabra ya está en el diccionario personal"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:556
+msgid "Remove {word} from the personal dictionary?"
+msgstr "¿Eliminar «{word}» del diccionario personal?"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:575
+msgid "Word removed."
+msgstr "Palabra eliminada."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:601
+msgid "One spelling error in the selected text"
+msgstr "Un error ortográfico en el texto seleccionado"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:603
+msgid "{count} spelling errors in the selected text"
+msgstr "{count} errores ortográficos en el texto seleccionado"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:627
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:687
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:688
+msgid "Spelling Errors"
+msgstr "Errores de ortografía"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:641
+msgid ""
+"Left and Right review errors. Enter or Down opens suggestions. Ctrl+Shift+P "
+"spells the word. Ctrl+Shift+S reads the sentence."
+msgstr ""
+"Izquierda y derecha recorren los errores. Intro o flecha abajo abre las "
+"sugerencias. Ctrl+Mayús+P deletrea la palabra. Ctrl+Mayús+S lee la frase."
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:648
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:704
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:705
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:709
+msgid "Suggestions"
+msgstr "Sugerencias"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:649
+msgid "Copy (Ctrl+C)"
+msgstr "Copiar (Ctrl+C)"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:650
+msgid "Apply (Ctrl+R)"
+msgstr "Aplicar (Ctrl+R)"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:678
+msgid "accepted: {suggestion}"
+msgstr "Se acepta {suggestion}"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:680
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:703
+msgid "Add to dictionary"
+msgstr "Añadir al diccionario"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:700
+msgid "Suggestions unavailable"
+msgstr "Sugerencias no disponibles"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:703
+msgid "Ignore for this session"
+msgstr "Ignorar para esta sesión"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:709
+msgid "No suggestions"
+msgstr "Sin sugerencias"
+
+#: addon/globalPlugins/spellcheck/__init__.py:402
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:718
+msgid "Checking spelling…"
+msgstr "Revisando ortografía…"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:731
+msgid "No misspellings"
+msgstr "Sin errores ortográficos"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:740
+msgid "Word too long to save"
+msgstr "La palabra es demasiado larga para guardarla"
+
+#: addon/globalPlugins/spellcheck/spellcheck_ui.py:767
+msgid ""
+"Automatic replacement is unavailable here. Press Ctrl+C to copy and paste "
+"manually."
+msgstr ""
+"Aquí no se puede sustituir automáticamente. Pulsa Ctrl+C para copiar y pega "
+"manualmente."
+
+#: addon/globalPlugins/spellcheck/__init__.py:64
+msgid "Copies the corrected text to the clipboard"
+msgstr "Copia el texto corregido al portapapeles."
+
+#: addon/globalPlugins/spellcheck/__init__.py:72
+msgid "Replaces the text in the edit field with the corrected text"
+msgstr "Reemplaza el texto en el campo de edición con el texto corregido"
+
+#: addon/globalPlugins/spellcheck/__init__.py:80
+msgid "Spell the current error or suggestion"
+msgstr "Deletrear el error o la sugerencia actual"
+
+#: addon/globalPlugins/spellcheck/__init__.py:88
+msgid "Read the sentence containing the current spelling error"
+msgstr "Leer la frase que contiene el error ortográfico actual"
+
+#: addon/globalPlugins/spellcheck/__init__.py:159
+msgid "Spellcheck is already active"
+msgstr "El corrector ya está activo"
+
+#: addon/globalPlugins/spellcheck/__init__.py:180
+#: addon/globalPlugins/spellcheck/__init__.py:218
+msgid "Spellcheck could not complete this action."
+msgstr "No se pudo completar la acción."
+
+#: addon/globalPlugins/spellcheck/__init__.py:225
+msgid ""
+"Choose a temporary spellcheck language or return to the profile or keyboard "
+"language"
+msgstr ""
+"Elegir un idioma temporal para la revisión o volver al idioma del perfil o "
+"del teclado"
+
+#: addon/globalPlugins/spellcheck/__init__.py:234
+msgid "Report the current spelling language"
+msgstr "Anunciar el idioma de revisión actual"
+
+#: addon/globalPlugins/spellcheck/__init__.py:261
+msgid ""
+"Following keyboard language. Spellcheck will ask you to choose a language."
+msgstr ""
+"Se sigue el idioma del teclado. El corrector te pedirá que elijas un idioma."
+
+#: addon/globalPlugins/spellcheck/__init__.py:263
+msgid "Using temporary language. {lang}."
+msgstr "Idioma temporal. {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:264
+msgid "Using profile language. {lang}."
+msgstr "Se usa el idioma del perfil. {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:265
+msgid "Using keyboard mapping. {lang}."
+msgstr "Se usa la asignación del teclado. {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:266
+msgid "Following keyboard layout. {lang}."
+msgstr "Se sigue la distribución del teclado. {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:267
+msgid "Following keyboard language. {lang}."
+msgstr "Se sigue el idioma del teclado. {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:274
+msgid "Associate the current keyboard with a spelling language"
+msgstr "Asociar el teclado actual con un idioma de revisión"
+
+#: addon/globalPlugins/spellcheck/__init__.py:284
+msgid "Could not identify the current keyboard."
+msgstr "No se pudo identificar el teclado actual."
+
+#: addon/globalPlugins/spellcheck/__init__.py:294
+msgid "Keyboard mapped to {lang}."
+msgstr "Teclado asociado a {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:297
+msgid "This keyboard now uses automatic detection."
+msgstr "Este teclado ahora usa la detección automática."
+
+#: addon/globalPlugins/spellcheck/__init__.py:300
+msgid "The temporary or profile language takes priority."
+msgstr "El idioma temporal o del perfil tiene prioridad."
+
+#: addon/globalPlugins/spellcheck/__init__.py:318
+msgid ""
+"Checks spelling errors for the selected text using the current input "
+"language"
+msgstr ""
+"Comprueba los errores ortográficos del texto seleccionado utilizando el "
+"idioma de entrada actual"
+
+#: addon/globalPlugins/spellcheck/__init__.py:329
+msgid "No text is selected"
+msgstr "No hay ningún texto seleccionado."
+
+#: addon/globalPlugins/spellcheck/__init__.py:332
+#: addon/globalPlugins/spellcheck/__init__.py:439
+msgid "Select a smaller section of text."
+msgstr "Selecciona menos texto."
+
+#: addon/globalPlugins/spellcheck/__init__.py:335
+msgid "Spellchecking is not supported here"
+msgstr "Aquí no se admite la corrección ortográfica"
+
+#: addon/globalPlugins/spellcheck/__init__.py:362
+msgid "Cannot download dictionaries in this mode."
+msgstr "No se pueden descargar diccionarios en este modo."
+
+#: addon/globalPlugins/spellcheck/__init__.py:365
+msgid "Bundled dictionary damaged. Reinstall Spellcheck."
+msgstr "El diccionario incluido está dañado. Reinstala el complemento."
+
+#: addon/globalPlugins/spellcheck/__init__.py:370
+msgid "Download the {lang} dictionary from LibreOffice on GitHub?"
+msgstr "¿Descargar el diccionario de {lang} de LibreOffice desde GitHub?"
+
+#: addon/globalPlugins/spellcheck/__init__.py:371
+msgid "Download Language Dictionary"
+msgstr "Descargar Diccionario de Idiomas"
+
+#: addon/globalPlugins/spellcheck/__init__.py:379
+#, python-brace-format
+msgid "Downloading Dictionary For Language {lang}"
+msgstr "Descarga del diccionario de idiomas {lang}"
+
+#. Translators: The user explicitly chose a temporary language.
+#: addon/globalPlugins/spellcheck/__init__.py:410
+msgid "Spellcheck language set to {lang}."
+msgstr "Idioma de revisión establecido en {lang}."
+
+#: addon/globalPlugins/spellcheck/__init__.py:412
+msgid "Dictionary downloaded."
+msgstr "Diccionario descargado."
+
+#: addon/globalPlugins/spellcheck/__init__.py:418
+msgid "Download failed. Check your connection and try again."
+msgstr "Error de descarga. Comprueba la conexión e inténtalo de nuevo."
+
+#: addon/globalPlugins/spellcheck/__init__.py:422
+msgid "Dictionary downloaded. Select the text and run Spellcheck again."
+msgstr "Diccionario descargado. Selecciona el texto y repite la revisión."
+
+#: addon/globalPlugins/spellcheck/__init__.py:441
+msgid "Could not check the text."
+msgstr "No se pudo revisar el texto."
+
+#: addon/globalPlugins/spellcheck/__init__.py:446
+#: addon/globalPlugins/spellcheck/__init__.py:483
+msgid "The selection changed. Run Spellcheck again."
+msgstr "La selección ha cambiado. Repite la revisión."
+
+#: addon/globalPlugins/spellcheck/__init__.py:449
+msgid "No spelling mistakes"
+msgstr "No hay errores ortográficos"
+
+#: addon/globalPlugins/spellcheck/__init__.py:469
+msgid "Corrected text copied"
+msgstr "Texto corregido copiado"
+
+#: addon/globalPlugins/spellcheck/__init__.py:471
+msgid "Copy failed. Try again."
+msgstr "No se pudo copiar. Inténtalo de nuevo."
+
+#: addon/globalPlugins/spellcheck/__init__.py:486
+msgid "Could not verify replacement. Check the original text."
+msgstr "No se pudo verificar la sustitución. Comprueba el texto original."
+
+#: addon/globalPlugins/spellcheck/__init__.py:491
+msgid "Personal words could not be saved in this mode."
+msgstr "No se pueden guardar palabras personales en este modo."
+
+#: addon/globalPlugins/spellcheck/__init__.py:503
+msgid "Text replaced"
+msgstr "Texto sustituido"
+
+#: addon/globalPlugins/spellcheck/__init__.py:503
+msgid "No changes"
+msgstr "Sin cambios"
+
+#. Translators: Description in the Add-on Store.
+#: buildVars.py:11
+msgid ""
+"Check selected text offline, review suggestions and save personal words in "
+"multiple languages."
+msgstr ""
+"Revisa texto seleccionado sin conexión, consulta sugerencias y guarda "
+"palabras personales en varios idiomas."
+
+#. Translators: Release notes shown in the Add-on Store.
+#: buildVars.py:16
+msgid ""
+"Review errors in context, search dictionaries and manage personal words. "
+"Choose a language for each keyboard or NVDA profile."
+msgstr ""
+"Revisa errores en contexto, busca diccionarios y gestiona palabras "
+"personales. Elige un idioma para cada teclado o perfil de NVDA."
+
+msgid ""
+"Paste the corrected text into the browser? This replaces your clipboard and "
+"may remove formatting."
+msgstr ""
+"¿Quieres pegar el texto corregido en el navegador? Se sustituirá el "
+"contenido del portapapeles y podría perderse el formato."
+
+msgid "Paste requested. Check the text in the browser."
+msgstr ""
+"Se ha solicitado pegar el texto. Comprueba el resultado en el navegador."
+
+msgid "Could not paste. Press Ctrl+C to copy and paste manually."
+msgstr ""
+"No se pudo pegar. Pulsa Ctrl+C para copiar y pega el texto manualmente."
+
+msgid "Ask before pasting corrections in a &browser"
+msgstr "Preguntar antes de pegar correcciones en el &navegador"
+
+msgid "&Don't ask again in this profile"
+msgstr "&No volver a preguntar en este perfil"
+
+msgid "&Paste"
+msgstr "&Pegar"
+
+msgid "&Back to review"
+msgstr "&Volver a la revisión"

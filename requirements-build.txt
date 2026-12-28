@@ -1,0 +1,4 @@
+SCons==4.11.1
+Markdown==3.11.5
+Babel==2.19.0
+polib==1.2.0

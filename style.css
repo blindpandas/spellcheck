@@ -1,26 +1,17 @@
-﻿@charset "utf-8";
-body { 
-font-family : Verdana, Arial, Helvetica, Sans-serif;
-line-height: 1.2em;
-} 
-h1, h2 {text-align: center}
-dt { 
-font-weight : bold; 
-float : left; 
-width: 10%;
-clear: left
-} 
-dd { 
-margin : 0 0 0.4em 0; 
-float : left;
-width: 90%;
-display: block;
-} 
-p { clear : both; 
-} 
-a { text-decoration : underline; 
-} 
-:active { 
-text-decoration : none; 
+@charset "utf-8";
+/* Spellcheck 2.0 help, updated 2026-12-27. */
+body {
+	color: CanvasText;
+	background: Canvas;
+	font: 1.125rem/1.6 system-ui, sans-serif;
+	margin: 2rem auto;
+	max-width: 70ch;
+	padding: 0 1.25rem 3rem;
+	overflow-wrap: anywhere;
 }
-a:focus, a:hover {outline: solid}
+h1, h2, h3 { line-height: 1.25; }
+h2 { margin-top: 1.75em; }
+li + li { margin-top: .5em; }
+a { text-decoration: underline; }
+a:focus { outline: .15em solid currentColor; outline-offset: .15em; }
+:dir(rtl) strong { unicode-bidi: isolate; }
