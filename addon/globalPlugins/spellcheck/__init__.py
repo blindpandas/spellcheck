@@ -326,7 +326,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self.busy = False
 
 	@script(
-		gesture="kb:nvda+alt+s",
+		gesture="kb:nvda+alt+f7",
 		category=CATEGORY,
 		description=_("Checks spelling errors for the selected text using the current input language"),
 	)

@@ -351,6 +351,14 @@ def exercise(root):
 	u.GetClassNameW(handle, buf, len(buf))
 	print("Selection checks and undo passed", flush=True)
 	engine = Dictionary(store.installed(root, "en_US"))
+	# Issue 6: selecting a whole line including Enter must keep the final blank line.
+	edit.SetValue("freind\n")
+	edit.SetSelection(-1, -1)
+	line = Selection.capture()
+	correction = Review(line.text, engine)
+	correction.replace(correction.errors[0], "friend")
+	assert line.replace(correction.render())
+	assert edit.GetValue() == "friend\n"
 	engine.excluded.add("freind")
 	with ReviewDialog(Review("freind", engine), "en_US", lambda *args: None, True) as sample:
 		sample.accept()
@@ -431,6 +439,9 @@ def exercise(root):
 		assert messages[-1] == "freind."
 		sample.accept()
 		sample.show_suggestions(sample.request, ["friend"])
+		with patch.object(wx.Window, "FindFocus", return_value=sample.items):
+			plugin.ReviewKeys().script_spell(None)
+			assert messages[-1] == "friend"
 		sample.read_context()
 		assert messages[-1] == "freind." and sample.items.GetStringSelection() == "friend"
 		sample.items.SetSelection(1)
@@ -752,7 +763,13 @@ def exercise(root):
 	copied = []
 
 	def copy_action(dialog):
-		dialog.result = "copy"
+		with (
+			patch.object(wx.Window, "FindFocus", return_value=dialog.items),
+			patch.object(dialog, "EndModal") as end,
+		):
+			plugin.ReviewKeys().script_copy_corrected_text(None)
+			end.assert_called_once_with(wx.ID_OK)
+			assert dialog.result == "copy"
 		return wx.ID_OK
 
 	plugin.gui.displayDialogAsModal = copy_action

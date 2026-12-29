@@ -1,8 +1,8 @@
-# Yazım denetimi 2.0
+# Yazım denetimi 2.0.1
 
 Fawaz Abdul Rahman ve Musharraf Omer tarafından geliştirilmiştir. 64 bit Windows üzerinde NVDA 2026.1 veya daha yeni bir sürüm gerekir.
 
-Metni seçip NVDA+Alt+S tuşlarına basın. Hatalar arasında sol ve sağ okla ilerleyin. Enter veya aşağı okla önerileri açın. Yukarı ve aşağı okla gezinip Enter ile seçin. Ctrl+Shift+P sözcüğü veya öneriyi harf harf okur. Geri sil seçimi temizler. Escape ile geri dönün veya incelemeyi iptal edin.
+Metni seçip NVDA+Alt+F7 tuşlarına basın. Hatalar arasında sol ve sağ okla ilerleyin. Enter veya aşağı okla önerileri açın. Yukarı ve aşağı okla gezinip Enter ile seçin. Ctrl+Shift+P sözcüğü veya öneriyi harf harf okur. Geri sil seçimi temizler. Escape ile geri dönün veya incelemeyi iptal edin.
 
 Bir sözcüğün tüm örneklerini bu inceleme için yok sayabilir veya kişisel sözlüğe ekleyebilirsiniz. Ctrl+R değişiklikleri uygular ve sözcükleri kaydeder. Desteklenmeyen düzenleyicilerde Ctrl+C ile düzeltilen metni kopyalayıp elle yapıştırın. Kopyalama pano içeriğini değiştirir ve kişisel sözcükleri kaydetmez. Değiştirme biçimlendirmeyi etkileyebilir.
 
@@ -30,4 +30,4 @@ Klavye izlenirken düzenleyicide istediğiniz klavyeye geçip NVDA+Alt+Shift+K t
 
 Ana yazım denetimi ayarlarında tanınan klavye düzenlerini giriş diline tercih edebilirsiniz. Her klavyeye ayrı bir dil atamak için Klavye dili eşlemelerini açın. Bu seçenek başlangıçta kapalıdır. Öncelik sırasıyla geçici dil, sabit profil dili, klavye eşlemesi ve otomatik algılamadadır. Eşlemeler etkin NVDA profilinde saklanır. Windows ayarları değişmez.
 
-<!-- Updated for Spellcheck 2.0 on 2026-12-27. -->
+<!-- Updated for Spellcheck 2.0.1 on 2026-12-29. -->

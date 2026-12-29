@@ -1,18 +1,18 @@
-# Spellcheck 2.0 for NVDA
+# Spellcheck 2.0.1 for NVDA
 
-Select text in an editor and press **NVDA+Alt+S**. Spellcheck checks the selection locally and lets you review each spelling error before changing anything. It works even when an editor has no accessible spellchecker.
+Select text in an editor and press **NVDA+Alt+F7**. Spellcheck checks the selection locally and lets you review each spelling error before changing anything. It works even when an editor has no accessible spellchecker.
 
 Spellcheck 2.0 requires NVDA 2026.1 or later on 64-bit Windows (x64). English and Arabic dictionaries are included. You can download dictionaries for other languages directly from Spellcheck.
 
 ## Install or upgrade
 
-Open **spellcheck-2.0.0.nvda-addon** with NVDA running, confirm installation and restart NVDA when prompted. If upgrading from an earlier version, keep your NVDA configuration folder. Spellcheck reuses personal word lists and verified dictionaries. It may ask to download a fresh copy of an older dictionary.
+Open **spellcheck-2.0.1.nvda-addon** with NVDA running, confirm installation and restart NVDA when prompted. If upgrading from an earlier version, keep your NVDA configuration folder. Spellcheck reuses personal word lists and verified dictionaries. It may ask to download a fresh copy of an older dictionary.
 
 ## Review a selection
 
-Spellcheck 1.x used a simulated NVDA menu. In version 2.0, errors and suggestions appear in a standard Windows dialog with a visible list and buttons. The familiar keyboard shortcuts still work.
+Spellcheck 1.x used a simulated NVDA menu. In version 2.0, errors and suggestions appear in a standard Windows dialog with a visible list and buttons.
 
-1. Select the text you want to check and press **NVDA+Alt+S**. If Spellcheck finds errors, the window title gives the total and focus moves to the first error.
+1. Select the text you want to check and press **NVDA+Alt+F7**. If Spellcheck finds errors, the window title gives the total and focus moves to the first error.
 2. Use **Left Arrow** and **Right Arrow** to move between errors. Press **Ctrl+Shift+S** to hear the surrounding text.
 3. Press **Enter** or **Down Arrow** to open the suggestions. Then use **Up Arrow** and **Down Arrow** to browse them. Press **Enter** to accept a suggestion or **Escape** to return to the errors list without choosing one.
 4. In either list, press **Ctrl+Shift+P** to have NVDA spell out the current word or suggestion. You can also use NVDA's review cursor to read the current navigator object character by character.
@@ -40,7 +40,7 @@ Press **Ctrl+Shift+S** in either list to hear the original sentence containing t
 
 ## Spellcheck in a browser
 
-Select text in a web editor, press **NVDA+Alt+S** and review the suggestions as you would in any other application. When you press **Ctrl+R** or choose **Apply**, Spellcheck tries to paste your corrections over the selection because it can't replace the text directly in a browser.
+Select text in a web editor, press **NVDA+Alt+F7** and review the suggestions as you would in any other application. When you press **Ctrl+R** or choose **Apply**, Spellcheck tries to paste your corrections over the selection because it can't replace the text directly in a browser.
 
 In supported fields, the review window asks you to confirm. Choosing **Paste** replaces your clipboard contents with the corrected plain text and leaves it there after pasting. Press **Escape** or choose **Back to review** to return to your corrections without pasting.
 
@@ -106,6 +106,10 @@ Protected fields and locked screens are excluded. Select up to 250,000 character
 
 ## What's new
 
+### Version 2.0.1
+
+- Press **NVDA+Alt+F7** to check selected text. This frees **NVDA+Alt+S** for NVDA’s Sound Split command. The three language shortcuts are unchanged.
+
 ### Version 2.0
 
 - Spellcheck now works with 64-bit NVDA, starting with NVDA 2026.1.
@@ -126,4 +130,4 @@ We thank everyone who has translated, reviewed or updated Spellcheck's interface
 
 Spellcheck is distributed under the GNU General Public License version 2. The package includes license notices for Hunspell, dictionaries and other components.
 
-<!-- Updated for Spellcheck 2.0 on 2026-12-27. -->
+<!-- Updated for Spellcheck 2.0.1 on 2026-12-29. -->

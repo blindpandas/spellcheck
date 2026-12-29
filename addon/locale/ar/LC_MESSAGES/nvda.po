@@ -2,10 +2,10 @@
 # Updated for Spellcheck 2.0 on 2026-12-27. Original translation credits retained below.
 msgid ""
 msgstr ""
-"Project-Id-Version: Spellcheck 2.0.0\n"
+"Project-Id-Version: Spellcheck 2.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/blindpandas/spellcheck/issues\n"
 "POT-Creation-Date: 2026-12-27 13:15+0100\n"
-"PO-Revision-Date: 2026-12-27 13:15+0100\n"
+"PO-Revision-Date: 2026-12-29 21:14+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: ar\n"
@@ -483,13 +483,9 @@ msgstr ""
 "دقّق النص المحدد محلياً وراجع الاقتراحات واحفظ كلماتك الشخصية بعدة لغات."
 
 #. Translators: Release notes shown in the Add-on Store.
-#: buildVars.py:16
-msgid ""
-"Review errors in context, search dictionaries and manage personal words. "
-"Choose a language for each keyboard or NVDA profile."
-msgstr ""
-"راجع الأخطاء في سياقها وابحث عن القواميس وأدر كلماتك الشخصية. اختر لغة لكل "
-"لوحة مفاتيح أو ملف تعريف في NVDA."
+#: buildVars.py:15
+msgid "Press NVDA+Alt+F7 to check selected text. NVDA+Alt+S is now free for Sound Split."
+msgstr "اضغط على NVDA+Alt+F7 لتدقيق النص المحدد. أصبح NVDA+Alt+S متاحاً لتقسيم الصوت."
 
 msgid ""
 "Paste the corrected text into the browser? This replaces your clipboard and "

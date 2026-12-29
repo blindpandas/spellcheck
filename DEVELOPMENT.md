@@ -13,7 +13,7 @@ python -m venv .venv
 .venv\Scripts\python.exe tools/build.py
 ```
 
-The build produces spellcheck-2.0.0.nvda-addon and spellcheck.pot. The archive check verifies paths, translated strings and placeholders, offline hashes, the x64 binary and Python syntax. Run with assertions enabled. [NV Access template 32582ba](https://github.com/nvaccess/addonTemplate/tree/32582baff23da77f42f89341ab44aa1092273948) supplies SCons, manifest generation and documentation. Gettext generation uses Babel and polib so the build works without system gettext. After editing translatable text, review and update the four PO catalogs. Keep placeholder names intact.
+The build produces spellcheck-2.0.1.nvda-addon and spellcheck.pot. The archive check verifies paths, translated strings and placeholders, offline hashes, the x64 binary and Python syntax. Run with assertions enabled. [NV Access template 32582ba](https://github.com/nvaccess/addonTemplate/tree/32582baff23da77f42f89341ab44aa1092273948) supplies SCons, manifest generation and documentation. Gettext generation uses Babel and polib so the build works without system gettext. After editing translatable text, review and update the four PO catalogs. Keep placeholder names intact.
 
 Optional integration tests require the matching [NVDA release source](https://github.com/nvaccess/nvda/tree/release-2026.3.3) and wxPython. The manifest test uses ConfigObj from an NVDA installation in Program Files. Never run these tests inside NVDA.
 
@@ -48,7 +48,9 @@ The manifest test extracts the NVDA parser from the checked-out release. The smo
 
 ## Keyboard checks
 
-1. Set the profile to follow the keyboard and clear any temporary language. With English (UK) and a German layout, verify British English by default. Press NVDA+Alt+Shift+K and confirm German. Verify the announcement with NVDA+Alt+Shift+S and run a check with NVDA+Alt+S.
+With default gestures, verify that NVDA+Alt+S cycles Sound Split modes, NVDA+Alt+F7 checks the selection and NVDA+Alt+Shift+S still reports the spelling language.
+
+1. Set the profile to follow the keyboard and clear any temporary language. With English (UK) and a German layout, verify British English by default. Press NVDA+Alt+Shift+K and confirm German. Verify the announcement with NVDA+Alt+Shift+S and run a check with NVDA+Alt+F7.
 2. Switch between US, UK, German and Arabic keyboards. Check that the mapped language follows the full input combination. Verify temporary language and fixed profile priority. Save NVDA configuration and restart to check persistence.
 3. Check that the layout preference is directly after Spelling language on the main panel and survives an upgrade. With it enabled, test a matching layout and language, a mixed pair, an unsupported layout and an explicit mapping. Verify the spoken source in each case.
 4. Open Keyboard language mappings before applying changes. Confirm the automatic rows reflect the pending checkbox. Test cancel and reset. Check the original application's keyboard when Windows uses a different input method per window. Confirm the correct profile is edited with an application trigger.
@@ -87,7 +89,7 @@ To regenerate the language catalog and six offline pairs, check out [LibreOffice
 
 ## Assemble the local release
 
-Run `python tools/release.py` from the repository root with the build dependencies installed and the Hunspell sources available. The script creates an installer, matching source ZIP, release notes and SHA-256 checksums in dist/spellcheck-2.0.0. It tests a freshly extracted source copy and compares both installer hashes before copying the files. It does not publish or install anything.
+Run `python tools/release.py` from the repository root with the build dependencies installed and the Hunspell sources available. The script creates an installer, matching source ZIP, release notes and SHA-256 checksums in dist/spellcheck-2.0.1. It tests a freshly extracted source copy and compares both installer hashes before copying the files. It does not publish or install anything.
 
 The optional environment variable SPELLCHECK_WORK sets the parent directory for external nvda, hunspell and dictionaries checkouts. Packaged native sources take precedence over the external checkout.
 
