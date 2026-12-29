@@ -1,8 +1,10 @@
-# Spellcheck 2.0.0
+# Spellcheck 2.0.1
 
-Spellcheck returns with support for 64-bit NVDA. Select text and press **NVDA+Alt+S** to review spelling errors locally.
+Select text and press **NVDA+Alt+F7** to check spelling. Spellcheck no longer takes over **NVDA+Alt+S**, so you can use it to cycle through NVDA’s Sound Split modes. Thanks to Joseph for reporting the conflict.
 
-## Changes since 1.1
+The language shortcuts and review commands are unchanged. You can customize the default shortcuts under **NVDA Preferences → Input Gestures → Spellcheck**.
+
+## Previously in 2.0.0
 
 - A standard Windows dialog replaces the simulated menu from version 1.x. It shows the error count and lets you inspect errors and suggestions with NVDA's review cursor.
 - Press **Enter** or **Down Arrow** for suggestions, **Ctrl+Shift+S** to hear the surrounding text and **Ctrl+Shift+P** to spell out a word or suggestion.
@@ -15,7 +17,7 @@ Spellcheck returns with support for 64-bit NVDA. Select text and press **NVDA+Al
 
 ## Upgrading
 
-Requires NVDA 2026.1 or later on Windows x64. Open **spellcheck-2.0.0.nvda-addon**, confirm and restart NVDA. Older dictionaries may need to be downloaded again. The add-on asks first. Direct replacement depends on editor support and may change rich formatting. Copying puts plain text on the clipboard and leaves pending personal words unsaved.
+Requires NVDA 2026.1 or later on Windows x64. Open **spellcheck-2.0.1.nvda-addon**, confirm and restart NVDA. Older dictionaries may need to be downloaded again. The add-on asks first. Direct replacement depends on editor support and may change rich formatting. Copying puts plain text on the clipboard and leaves pending personal words unsaved.
 
 ## Project history
 

@@ -4,7 +4,7 @@ Fawaz Abdul Rahman and Musharraf Omer created Spellcheck as part of the Blind Pa
 
 ## Source and build instructions
 
-Distribute **spellcheck-2.0.0-source.zip** alongside **spellcheck-2.0.0.nvda-addon** with equivalent access. The source archive includes the Python code, build scripts, help and translation sources, dictionary data, sound cues, and the complete Hunspell source tree under **native-source/hunspell**. [DEVELOPMENT.md](DEVELOPMENT.md) explains how to build the add-on and native library.
+Distribute **spellcheck-2.0.1-source.zip** alongside **spellcheck-2.0.1.nvda-addon** with equivalent access. The source archive includes the Python code, build scripts, help and translation sources, dictionary data, sound cues, and the complete Hunspell source tree under **native-source/hunspell**. [DEVELOPMENT.md](DEVELOPMENT.md) explains how to build the add-on and native library.
 
 ## Components and acknowledgments
 

@@ -10,11 +10,9 @@ addon_info = AddonInfo(
 	addon_description=_(
 		"Check selected text offline, review suggestions and save personal words in multiple languages."
 	),
-	addon_version="2.0.0",
+	addon_version="2.0.1",
 	# Translators: Release notes shown in the Add-on Store.
-	addon_changelog=_(
-		"Review errors in context, search dictionaries and manage personal words. Choose a language for each keyboard or NVDA profile."
-	),
+	addon_changelog=_("Press NVDA+Alt+F7 to check selected text. NVDA+Alt+S is now free for Sound Split."),
 	addon_author="Fawaz Abdul Rahman <fawaz.ar94@gmail.com> & Musharraf Omer <ibnomer2011@hotmail.com>",
 	addon_url="https://github.com/blindpandas/spellcheck/",
 	addon_sourceURL="https://github.com/blindpandas/spellcheck",

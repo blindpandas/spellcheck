@@ -1,4 +1,4 @@
-"""Check the package with the actual manifest parser from NVDA's matching source."""
+"""Check the package against NVDA's manifest parser and default global shortcuts."""
 
 import ast
 import io
@@ -40,8 +40,30 @@ context = {
 	"IO": __import__("typing").IO,
 }
 definitions("addonHandler/__init__.py", {"AddonManifest", "validate_apiVersionString"}, context)
+
+
+def keyboard_shortcuts(code):
+	"""Compare literal keyboard gestures across layouts, ignoring case and modifier order."""
+	keys = set()
+	for node in ast.walk(ast.parse(code)):
+		if isinstance(node, ast.Constant) and isinstance(node.value, str):
+			match = re.fullmatch(r"kb(?:\(\w+\))?:(.+)", node.value.lower())
+			if match:
+				keys.add(frozenset(match[1].split("+")))
+	return keys
+
+
 with zipfile.ZipFile(f"spellcheck-{addon_info['addon_version']}.nvda-addon") as archive:
+	nvda = keyboard_shortcuts((source / "globalCommands.py").read_bytes())
+	plugin = keyboard_shortcuts(archive.read("globalPlugins/spellcheck/__init__.py"))
+	# Review-only Ctrl+C and other dialog commands are scoped to our list.
+	global_keys = {key for key in plugin if "nvda" in key}
+	assert {"nvda", "alt", "s"} in nvda  # Sound Split in the reference NVDA release.
+	assert {"nvda", "alt", "f7"} in global_keys
+	assert not global_keys & nvda, global_keys & nvda
+	print("Global shortcut check passed")
 	for lang in ("en", "ar", "es", "fa", "tr"):
+		assert b"NVDA+Alt+F7" in archive.read(f"doc/{lang}/readme.html"), lang
 		translated = None if lang == "en" else io.BytesIO(archive.read("locale/" + lang + "/manifest.ini"))
 		manifest = context["AddonManifest"](io.BytesIO(archive.read("manifest.ini")), translated)
 		assert not manifest.errors, manifest.errors

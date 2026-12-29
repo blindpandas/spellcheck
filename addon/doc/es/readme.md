@@ -1,8 +1,8 @@
-# Corrector ortográfico 2.0
+# Corrector ortográfico 2.0.1
 
 Desarrollado por Fawaz Abdul Rahman y Musharraf Omer para NVDA 2026.1 o posterior en Windows de 64 bits.
 
-Selecciona texto y pulsa NVDA+Alt+S. Usa las flechas izquierda y derecha para revisar errores. Intro o flecha abajo abre las sugerencias. Recorre la lista con las flechas arriba y abajo y pulsa Intro para elegir. Ctrl+Mayús+P deletrea la palabra o sugerencia. Retroceso borra la elección. Escape vuelve a la lista de errores o cancela la revisión.
+Selecciona texto y pulsa NVDA+Alt+F7. Usa las flechas izquierda y derecha para revisar errores. Intro o flecha abajo abre las sugerencias. Recorre la lista con las flechas arriba y abajo y pulsa Intro para elegir. Ctrl+Mayús+P deletrea la palabra o sugerencia. Retroceso borra la elección. Escape vuelve a la lista de errores o cancela la revisión.
 
 Puedes ignorar todas las apariciones de una palabra durante la revisión o añadirla al diccionario personal. Ctrl+R aplica las correcciones y guarda palabras. En editores sin sustitución directa, pulsa Ctrl+C y pega el texto manualmente. Copiar sustituye el contenido del portapapeles y no guarda palabras. La sustitución puede cambiar el formato.
 
@@ -30,4 +30,4 @@ Al seguir el teclado, cambia al teclado deseado en el editor y pulsa NVDA+Alt+Ma
 
 En los ajustes principales del corrector puedes dar preferencia a las distribuciones reconocidas sobre el idioma de entrada. Abre Asignaciones de idioma del teclado para configurar cada teclado por separado. Esta opción viene desactivada. Tienen prioridad el idioma temporal, el idioma fijo del perfil, la asignación y la detección automática, en ese orden. Las asignaciones se guardan en el perfil activo de NVDA sin cambiar los ajustes de Windows.
 
-<!-- Updated for Spellcheck 2.0 on 2026-12-27. -->
+<!-- Updated for Spellcheck 2.0.1 on 2026-12-29. -->
